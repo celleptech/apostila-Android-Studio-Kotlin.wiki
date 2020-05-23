@@ -15,6 +15,7 @@ em
 bloco
 */
 ```
+[< Playground />](https://pl.kotl.in/u_dTaNpzQ?theme=darcula)
 
 ## Variável
 Entidade que referência um valor que pode ser alterado ao longo da execução do código.
