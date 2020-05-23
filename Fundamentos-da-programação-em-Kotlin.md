@@ -5,7 +5,8 @@ Kotlin é uma linguagem moderna, multiplataforma, estaticamente tipada, múlti p
 2. [Variável](#Variável)
 3. [Constante](#Constante)
 
-## Comentários 
+## Comentários
+```kotlin
 // Comentário de uma linha
 
 /*
@@ -13,15 +14,16 @@ Comentário
 em
 bloco
 */
+```
 
 ## Variável
 Entidade que referência um valor que pode ser alterado ao longo da execução do código.
-
+```kotlin
 var nomeDaVariavel = valor
 
-ex:
+// Exemplo:
 var nome = "Cellia"
-
+```
 ## Constante
 Também é uma entidade que referência um valor, porem este valor não pode ser altera ao longo da execução do código.
 
