@@ -1,5 +1,3 @@
-# Fundamentos da programação em Kotlin
-
 ## Comentários 
 // Comentário de uma linha
 
