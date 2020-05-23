@@ -1,3 +1,10 @@
+Kotlin é uma linguagem moderna, multiplataforma, estaticamente tipada, múlti propósitos com inferência de tipos criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
+
+**Conteúdo:**
+1. [Comentários](#Comentários)
+2. [Variável](#Variável)
+3. [Constante](#Constante)
+
 ## Comentários 
 // Comentário de uma linha
 
