@@ -25,29 +25,28 @@ var nomeDaVariavel = valor
 // Exemplo:
 var nome = "Cellia"
 ```
-## Constante
-Também é uma entidade que referência um valor, porem este valor não pode ser altera ao longo da execução do código.
 
+## Constante
+Também é uma entidade que referência um valor, porem este valor não pode ser alterado ao longo da execução do código.
+```kotlin
 val nomeDaConstante = valor
 
-ex:
+// Exemplo:
 val tipoSanguineo = "O+"
+```
 
 ## Saída de dados
-Funções padrão da linguagem para escrever dados no console
-
-println( )
-Escreve dados em uma nova linha no console
-
-ex.
+São funções do Kotlin `print()` `println()` responsáveis por escrever dados no console
+```kotlin
 println("Olá, Mundo")
+```
 
 ## Template String
 Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos (variável ou constante).
 Os valores dinâmicos são referenciados dentro da string pelo caracter $ (dólar ou cifrão).
 Lembre-se que strings são caracteres envoltos por aspas " ... ".
-
-ex.
+```kotlin
+// Exemplo:
 var nome = "Cellia" 
 var idade = 31
 var peso = 75.8
@@ -57,6 +56,7 @@ println("Meu nome é $nome, minha idade $idade, meu peso $peso")
 
 // Utilizando concatenação
 println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso )
+```
 
 ## Caracteres Especiais
 \n	- Quebra de linha
