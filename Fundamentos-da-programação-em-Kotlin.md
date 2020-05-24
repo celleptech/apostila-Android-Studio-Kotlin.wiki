@@ -1,4 +1,4 @@
-Kotlin é uma linguagem moderna, multiplataforma, estaticamente tipada, múlti propósitos com inferência de tipos criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
+Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, múlti propósitos com inferência de tipos criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
 **Conteúdo:**
 1. [Comentários](#Comentários)
@@ -18,33 +18,44 @@ bloco
 [< Playground />](https://pl.kotl.in/u_dTaNpzQ?theme=darcula)
 
 ## Variável
-Entidade que referência um valor que pode ser alterado ao longo da execução do código.
+É uma entidade que possui um nome e referência um valor que pode ser alterado ao longo da execução do código.
 ```kotlin
-var nomeDaVariavel = valor
+// Declarando uma variável
+var logradouro = "R. C, nº 1972"
 
-// Exemplo:
-var nome = "Cellia"
+// Alterando seu valor
+logradouro = "R. Java, nº 1996"
+logradouro = "R. Kotlin, nº 2016"
 ```
 
 ## Constante
-Também é uma entidade que referência um valor, porem este valor não pode ser alterado ao longo da execução do código.
+Também é uma entidade que possui um nome e referência um valor, porem este valor não pode ser alterado ao longo da execução do código.
 ```kotlin
-val nomeDaConstante = valor
-
-// Exemplo:
 val tipoSanguineo = "O+"
+
+// Isto resultará em um erro pois não é possível atribuir um novo valor a uma constante
+tipoSanguineo = "O-"
 ```
 
 ## Saída de dados
-São funções do Kotlin `print()` `println()` responsáveis por escrever dados no console
+São funções no Kotlin `print()` `println()` responsáveis por escrever dados no console.
 ```kotlin
-println("Olá, Mundo")
+// Escreve no console sem quebra de linhas
+print("Olá, ")
+print("Mundo")
+// -> Olá, Mundo
+
+// Escreve no console com quebra de linhas
+println("Olá, ")
+println("Mundo")
+// -> Olá, 
+// -> Mundo
 ```
 
 ## Template String
-Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos (variável ou constante).
-Os valores dinâmicos são referenciados dentro da string pelo caracter $ (dólar ou cifrão).
-Lembre-se que strings são caracteres envoltos por aspas " ... ".
+Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos (variável ou constante), sendo uma alternativa mais intuitiva a concatenação.
+
+Os valores dinâmicos são referenciados dentro da string (caracteres envoltos por aspas " ... ") pelo caracter $ (dólar ou cifrão).
 ```kotlin
 // Exemplo:
 var nome = "Cellia" 
@@ -53,9 +64,11 @@ var peso = 75.8
 
 // Utilizando interpolação
 println("Meu nome é $nome, minha idade $idade, meu peso $peso")
+// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 
 // Utilizando concatenação
 println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso )
+// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 ```
 
 ## Caracteres Especiais
@@ -67,44 +80,56 @@ print("Linha2\n")
 print("Linha3\n")
 
 ## Tipos de Dados
-Um dos grandes diferenciais da linguagem de programação Kotlin é fato de não trabalha com tipos primitivos
-como em linguagem de programação mais antigas (C++ ou Java)
+O sistema de tipos do Kotlin nos permite representar dados específico como, números inteiros, decimais, sequencia de caracteres, booleanos dentre outros.
 
-Em Kotlin tudo é um objeto inclusive os tipos de dados.
-Em Kotlin os nomes das classes são escritos com a primeira letra maiúscula. 
+### Byte
+* Números Inteiros de até 1 byte
+* -128 a 127
 
-Int	- Número Inteiro de até 32 bits
+## Short
+* Números inteiros de até 2 bytes
+* -32768 a 32767
 
-Byte	- Número Inteiro de até 8 bits
+### Int
+* Números inteiros de até 4 bytes
+* –2147483648 a 2147483647
 
-Long	- Número Inteiro de até 64 bits
+### Long	
+* Números inteiros de até 8 bytes
+* –9223372036854775808 a 9223372036854775807
 
-Float	- Número decimal de até 32 bits
+### Float
+* Números decimais de até 4 bytes
+* -3.4E+38 a +3.4E+38
 
-Double	- Número decimal de até 64 bits
+### Double
+* Números decimais de até 8 bytes
+* -1.7E+308 a +1.7E+308
 
-Boolean	- 0 ou 1 true ou false 1 bit >> true / false
+### Boolean	
+* Valores true ou false
 
-String	- Sequência de caracteres >> "********"
+### String
+* Sequência de caracteres envolta por aspas "..."
+* "Hello, world!!!"
 
-Char	- Um único caracter 16bits >> '*'
+### Char
+* Um único caracter envolto por aspas simples '...'
+* 'a'
 
-## Tipagem implícita e explicita
-A linguagem Kotlin trabalha com inferência de tipo, isso significa que o compilador consegue
-determinar o tipo de dado que estamos trabalhando, podemos dizer que isso se trata
-de tipagem implícita ou dinâmica.
+## Inferencia de tipo
+Kotlin é uma linguagem `fortemente tipada` que suporta `inferência de tipo`, isso significa que o compilador consegue determinar automaticamente o tipo de dado em uma variável.
 
-ex.
+```kotlin
 var linguagem = "Python"
-
-No exemplo acima o compilador consegue inferir que a variável *linguagem* referência um dado
-do tipo *String*.
+```
+No exemplo acima o compilador consegue inferir que a variável `linguagem` referência um dado
+do tipo `String`.
 
 No exemplo a seguir será definido explicitamente o tipo de dado a variável.
-
-ex.
+```kotlin
 var linguagem: String = "Ruby"
-
+```
 ## Operadores Aritméticos
 São os operadores da matemática.
 
