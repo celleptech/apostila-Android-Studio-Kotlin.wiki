@@ -25,8 +25,7 @@ Comentários não são interpretados pela linguagem e são utilizados para adici
 
 /*
 Comentário
-em
-bloco
+Multi-linha
 */
 ```
 
@@ -49,6 +48,7 @@ val tipoSanguineo = "O+"
 // Atribuir um novo valor resultará em erro
 tipoSanguineo = "O-"
 ```
+[Testar on-line](https://pl.kotl.in/Cn6sdMtLv)
 
 ## Saída de dados
 As funções `print()` e `println()` permitem escrever dados no console.
@@ -64,6 +64,7 @@ println("Mundo")
 //> Olá, 
 // -> Mundo
 ```
+[Testar on-line](https://pl.kotl.in/TRa0MM5oF)
 
 ## Template String
 Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos, é uma alternativa mais intuitiva a concatenação.
