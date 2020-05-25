@@ -48,7 +48,6 @@ val tipoSanguineo = "O+"
 // Atribuir um novo valor resultará em erro
 tipoSanguineo = "O-"
 ```
-[Testar on-line](https://pl.kotl.in/Cn6sdMtLv)
 
 ## Saída de dados
 As funções `print()` e `println()` permitem escrever dados no console.
@@ -57,14 +56,15 @@ As funções `print()` e `println()` permitem escrever dados no console.
 print("Olá, ")
 print("Mundo")
 // -> Olá, Mundo
+```
 
+```kotlin
 // Escreve no console com quebra de linha
 println("Olá, ")
 println("Mundo")
 //> Olá, 
 // -> Mundo
 ```
-[Testar on-line](https://pl.kotl.in/TRa0MM5oF)
 
 ## Template String
 Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos, é uma alternativa mais intuitiva a concatenação.
