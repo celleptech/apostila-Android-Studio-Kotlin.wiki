@@ -6,6 +6,7 @@ Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, pode ser ut
 3. [Constante](#Constante)
 
 ## Comentários
+Comentários não são interpretados pela linguagem e são utilizados para adicionar anotações no código. 
 ```kotlin
 // Comentário de uma linha
 
@@ -15,7 +16,6 @@ em
 bloco
 */
 ```
-[< Playground />](https://pl.kotl.in/u_dTaNpzQ?theme=darcula)
 
 ## Variável
 É uma entidade que possui um nome e referência um valor que pode ser alterado ao longo da execução do código.
@@ -29,11 +29,11 @@ logradouro = "R. Kotlin, nº 2016"
 ```
 
 ## Constante
-Também é uma entidade que possui um nome e referência um valor, porem este valor não pode ser alterado ao longo da execução do código.
+Este tipo de variável é de apenas leitura por isso seu valor não pode ser alterado ao longo da execução do código.
 ```kotlin
 val tipoSanguineo = "O+"
 
-// Isto resultará em um erro pois não é possível atribuir um novo valor a uma constante
+// Atribuir um novo valor resultará em erro
 tipoSanguineo = "O-"
 ```
 
@@ -48,14 +48,14 @@ print("Mundo")
 // Escreve no console com quebra de linha
 println("Olá, ")
 println("Mundo")
-// -> Olá, 
+//> Olá, 
 // -> Mundo
 ```
 
 ## Template String
-Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos (variável ou constante), sendo uma alternativa mais intuitiva a concatenação.
+Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos, é uma alternativa mais intuitiva a concatenação.
 
-Os valores dinâmicos são referenciados dentro da string (caracteres envoltos por aspas " ... ") pelo caracter $ (dólar ou cifrão).
+Os valores dinâmicos são referenciados dentro da string (caracteres envoltos por aspas " ... ") pelo caracter $ (dólar/ cifrão).
 ```kotlin
 // Exemplo:
 var nome = "Cellia" 
@@ -66,21 +66,16 @@ var peso = 75.8
 println("Meu nome é $nome, minha idade $idade, meu peso $peso")
 // -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 
+// Expressões devem ser envoltas por chaves {}
+println("Minha idade é ${idade+1}")
+
 // Utilizando concatenação
 println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso )
 // -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 ```
 
-## Caracteres Especiais
-```kotlin
-// \n adiciona quebra de linha
-print("Linha1\n")
-print("Linha2\n")
-print("Linha3\n")
-```
-
 ## Tipos de Dados
-O sistema de tipos do Kotlin nos permite representar dados específico como, números inteiros, decimais, sequencia de caracteres, booleanos dentre outros.
+O sistema de tipos do Kotlin nos permite representar dados específico, como, números inteiros, decimais, sequencia de caracteres, booleanos dentre outros.
 
 ### Byte
 * Números Inteiros de até 1 byte
@@ -117,8 +112,11 @@ O sistema de tipos do Kotlin nos permite representar dados específico como, nú
 * Um único caracter envolto por aspas simples '...'
 * 'a'
 
+### Unit
+* Representa o tipo vazio. Corresponde ao tipo void no Java
+
 ## Inferencia de tipo
-Kotlin é uma linguagem `fortemente tipada` que suporta `inferência de tipo`, isso significa que a linguagem consegue determinar automaticamente o tipo de dado em uma variável.
+Kotlin é uma linguagem `fortemente tipada` mas que suporta `inferência de tipo`, isso significa que a linguagem consegue determinar automaticamente o tipo de dado em uma variável.
 
 ```kotlin
 // O Kotlin consegue determinar que a variável é do tipo String 
@@ -133,41 +131,61 @@ var linguagem: String = "Ruby"
 ## Operadores Aritméticos
 São os operadores da matemática.
 
-+	Adição
--	Subtração
-*	Multiplicação
-/ 	Divisão
-%	Módulo (Resto da divisão)
-
-```kotlin
-println(10 / 2)
-// -> 5
-```
-
+Adição `+`, Subtração `-`, Multiplicação `*`, Divisão `/`, Módulo (Resto da divisão) `%`
 ```kotlin
 val a = 20
 val b = 5
-println(a + b)
+println(a+b)
 // -> 25
 ```
 
-## Operadores de atribuição
-=	Atribui valor
-
 ```kotlin
-var idade = 18
+// Parênteses também podem ser usados em expressões para indicar a precedência
+println(10+(2*5))
+// -> 20
 ```
 
-## Operadores de comparação
-Estes operadores permitem comparar valores, e o resultado desta comparação
-resulta em um valor do tipo Boolean (true ou false)
+```kotlin
+println(10/2)
+// -> 5
 
-==	Igual à
-!=	Diferente de
->	Maior que
-<	Menor que
->=	Maior ou igual à
-<=	Menor ou igual à
+println(10%2)
+// -> 0
+```
+
+## Operador de atribuição
+O operador `=` é utilizado para atribuir valores
+
+```kotlin
+var sexo = 'F'
+```
+
+## Operadores compostos de atribuição
+Estes operadores são na verdade atalhos.
+
+* `+=` equivalente a: x = x + y
+* `-=` equivalente a: x = x - y	
+* `*=` equivalente a: x = x * y	
+* `/=` equivalente a: x = x / y	
+* `%=` equivalente a: x = x % y	
+
+```kotlin
+var x = 1
+
+x += 1
+println(x)
+// -> 2
+```
+
+## Operadores relacionais
+Os operadores relacionais comparam o membro a esquerda com o membro a direita e o resultado da comparação resulta em um valor booleano (true ou false).
+
+* `==`	Igual à
+* `!=`	Diferente de
+* `>`	Maior que
+* `<`	Menor que
+* `>=`	Maior ou igual à
+* `<=`	Menor ou igual à
 
 ```kotlin
 println("abacaxi" == "Abacaxi")
@@ -179,24 +197,6 @@ println(10 > 5)
 
 Note que o valor a direita é comparado com o valor a esquerda e o resultado desta
 comparação resulta em um booleano.
-
-## Operadores compostos de atribuição
-Estes operadores são na verdade atalhos.
-
-+=
--=	
-*=	
-/=	
-%=	
-
-```kotlin
-var y = 1
-
-// equivalente a: y = y + 1
-y += 1
-println(y)
-// -> 2
-```
 
 ## Operadores de incremento e decremento
 Aumenta ou diminui em 1 (uma unidade) o valor da variável.
