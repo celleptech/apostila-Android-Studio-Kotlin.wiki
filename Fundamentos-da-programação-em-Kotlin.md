@@ -178,7 +178,7 @@ println(x)
 ```
 
 ## Operadores relacionais
-Os operadores relacionais comparam o membro a esquerda com o membro a direita e o resultado da comparação resulta em um valor booleano (true ou false).
+Os operadores relacionais comparam o membro a esquerda com o membro a direita e o resultado da comparação é um valor booleano (true ou false).
 
 * `==`	Igual à
 * `!=`	Diferente de
@@ -188,21 +188,18 @@ Os operadores relacionais comparam o membro a esquerda com o membro a direita e 
 * `<=`	Menor ou igual à
 
 ```kotlin
-println("abacaxi" == "Abacaxi")
+println("abacaxi"=="Abacaxi")
 // -> false
 
-println(10 > 5)
+println(10>5)
 // -> true
 ```
-
-Note que o valor a direita é comparado com o valor a esquerda e o resultado desta
-comparação resulta em um booleano.
 
 ## Operadores de incremento e decremento
 Aumenta ou diminui em 1 (uma unidade) o valor da variável.
 
-++
---
+* `++` Incremento
+* `--` Decremento
 
 ```kotlin
 var y = 1
@@ -222,57 +219,119 @@ println(y)
 Estes operadores permitem juntar expressões e submetê-las a operações lógicas, os resultados
 das operações lógicas também retornam valores do tipo Boolean (true ou false).
 
-&& AND (E)
-|| OR (OU)
-! NOT (Não)
+* `&&` Operador and (e)
+* `||` Operador or (ou)
+* `!` Operador not (não)
 
 ```kotlin
-true && true = true
-true && false = false
-false && true = false
-false && false = false
+true  && true  // -> true
+true  && false // -> false
+false && true  // -> false
+false && false // -> false
 ```
 
 ```kotlin
-true || true = true
-true || false = true
-false || true = true
-false || false = false
+true  || true  // -> true
+true  || false // -> true
+false || true  // -> true
+false || false // -> false
 ```
 
 ```kotlin
-!true = false
-!false = true
+// Faz a inversão do resultado
+!true  // -> false
+!false // -> true
 ```
 
 ```kotlin
-ex.
 1 > 2 && 'a' == 'a'
 // -> false
 
 10 != 1 && 5 <= 5
 // -> true
+
+5 == 1 || 10 < 11
+// -> true 
 ```
 
 ## Estrutura condicional
-Conjunto de instruções (if/else) presentes na maioria das linguagens de programação que permitem executar instruções se uma determinada condição for verdadeira (true) e outras se for falsa (false).
+Conjunto de instruções `if`,`else if`, `else` presentes na maioria das linguagens de programação, permitem executar certas instruções se uma determinada condição for verdadeira `true` e outras caso seja falsa `false`.
 
 ```kotlin
-if (idade >= 18) {
+// if simples
+val clima = "chuva"
+
+if (clima == "chuva") {
     // Instrução executa se a condição for verdadeira
-    println("Você pode Dirigir")
+    println("Leve um guarda-chuva")
+}
+
+println("Vai trabalhar")
+```
+
+```kotlin
+// if/else simples
+val clima = "chuva de canivete"
+
+if (clima == "chuva") {
+    // Instrução executa se a condição for verdadeira
+    println("Leve um guarda-chuva")
 } else {
     // Instrução executa se a condição for falsa
-    println("Você não pode Dirigir")
+    println("Clima desconhecido")
 }
+
+println("Vai trabalhar")
+```
+
+```kotlin
+// if composto
+val clima = "neve"
+
+if (clima == "chuva") {
+    println("Leve um guarda-chuva")
+} else if(clima == "neve") {
+    println("Use cachecol")
+} else {
+    println("Clima desconhecido")
+}
+
+println("Vai trabalhar")
 ```
 
 ## Estrutura de repetição
-Conjunto de instruções (for, while) presentes na maioria das linguagens de programação que permitem executar um bloco de códigos enquanto uma determinada condições for verdadeira.
+Conjunto de instruções `for`, `while` presentes na maioria das linguagens de programação, permitem executar um bloco de códigos enquanto determinada condições for verdadeira.
 ```kotlin
-val action = "Lave as mãos"
-
-for (n in 1..5) {
-  println("action - $n")
+println("Espalhe o sabão sobre as mãos")
+for (vezes in 1..5) {
+  println("Esfregue")
 }
+println("Enxágue as mãos")
 ```
+
+```kotlin
+var maosSujas = true
+
+println("Espalhe o sabão sobre as mãos")
+while (maosSujas) {
+  println("Esfregue")
+  // caso maosSujas nunca seja false entraremos em um loop infinito
+}
+println("Enxágue as mãos")
+```
+
+## Listas
+Também conhecidas como `arrays` ou `vetores`, são listas de valores ordenados por um índice numérico iniciado em 0 `zero`. 
+
+```kotlin
+// Definindo uma lista
+val capital = arrayOf("Distrito Federal", "Paris", "Washington", "Pequim", "Roma")
+
+// Acessando determinado índice na lista
+println(capital[1])
+// -> Paris
+
+// Imprimindo o conteúdo da lista
+println(capital)
+// -> [Distrito Federal, Paris, Washington, Pequim, Roma]
+``` 
