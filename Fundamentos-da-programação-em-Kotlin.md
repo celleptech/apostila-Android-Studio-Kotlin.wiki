@@ -1,4 +1,4 @@
-Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, múlti propósitos com inferência de tipos criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
+Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, pode ser utilizada para múltiplos propósitos e possui suporte a inferência de tipos. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
 **Conteúdo:**
 1. [Comentários](#Comentários)
@@ -38,14 +38,14 @@ tipoSanguineo = "O-"
 ```
 
 ## Saída de dados
-São funções no Kotlin `print()` `println()` responsáveis por escrever dados no console.
+As funções `print()` e `println()` permitem escrever dados no console.
 ```kotlin
-// Escreve no console sem quebra de linhas
+// Escreve no console sem quebra de linha
 print("Olá, ")
 print("Mundo")
 // -> Olá, Mundo
 
-// Escreve no console com quebra de linhas
+// Escreve no console com quebra de linha
 println("Olá, ")
 println("Mundo")
 // -> Olá, 
@@ -72,12 +72,12 @@ println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso
 ```
 
 ## Caracteres Especiais
-\n	- Quebra de linha
-
-ex.
+```kotlin
+// \n adiciona quebra de linha
 print("Linha1\n")
 print("Linha2\n")
 print("Linha3\n")
+```
 
 ## Tipos de Dados
 O sistema de tipos do Kotlin nos permite representar dados específico como, números inteiros, decimais, sequencia de caracteres, booleanos dentre outros.
@@ -118,18 +118,18 @@ O sistema de tipos do Kotlin nos permite representar dados específico como, nú
 * 'a'
 
 ## Inferencia de tipo
-Kotlin é uma linguagem `fortemente tipada` que suporta `inferência de tipo`, isso significa que o compilador consegue determinar automaticamente o tipo de dado em uma variável.
+Kotlin é uma linguagem `fortemente tipada` que suporta `inferência de tipo`, isso significa que a linguagem consegue determinar automaticamente o tipo de dado em uma variável.
 
 ```kotlin
+// O Kotlin consegue determinar que a variável é do tipo String 
 var linguagem = "Python"
 ```
-No exemplo acima o compilador consegue inferir que a variável `linguagem` referência um dado
-do tipo `String`.
 
-No exemplo a seguir será definido explicitamente o tipo de dado a variável.
 ```kotlin
+// Definindo o tipo explicitamente
 var linguagem: String = "Ruby"
 ```
+
 ## Operadores Aritméticos
 São os operadores da matemática.
 
@@ -139,22 +139,24 @@ São os operadores da matemática.
 / 	Divisão
 %	Módulo (Resto da divisão)
 
-ex.
+```kotlin
 println(10 / 2)
-// 5
+// -> 5
+```
 
-ex.
-var a = 20
-var b = 5
+```kotlin
+val a = 20
+val b = 5
 println(a + b)
-// 25
+// -> 25
+```
 
 ## Operadores de atribuição
 =	Atribui valor
 
-ex.
+```kotlin
 var idade = 18
-
+```
 
 ## Operadores de comparação
 Estes operadores permitem comparar valores, e o resultado desta comparação
@@ -167,13 +169,13 @@ resulta em um valor do tipo Boolean (true ou false)
 >=	Maior ou igual à
 <=	Menor ou igual à
 
-ex.
-
+```kotlin
 println("abacaxi" == "Abacaxi")
-// false
+// -> false
 
 println(10 > 5)
-// true
+// -> true
+```
 
 Note que o valor a direita é comparado com o valor a esquerda e o resultado desta
 comparação resulta em um booleano.
@@ -187,11 +189,14 @@ Estes operadores são na verdade atalhos.
 /=	
 %=	
 
-ex.
-Considere a variável: var y = 1
+```kotlin
+var y = 1
 
-// equivale a "y = y + 1" e resulta em 2
+// equivalente a: y = y + 1
 y += 1
+println(y)
+// -> 2
+```
 
 ## Operadores de incremento e decremento
 Aumenta ou diminui em 1 (uma unidade) o valor da variável.
@@ -199,14 +204,19 @@ Aumenta ou diminui em 1 (uma unidade) o valor da variável.
 ++
 --
 
-ex.
-Considere a variável: var y = 1
-
+```kotlin
+var y = 1
 y++
-// 2
+println(y)
+// -> 2
+```
 
+```kotlin
+var y = 4
 y--
-// 0
+println(y)
+// -> 3
+```
 
 ## Operadores lógicos
 Estes operadores permitem juntar expressões e submetê-las a operações lógicas, os resultados
@@ -216,44 +226,53 @@ das operações lógicas também retornam valores do tipo Boolean (true ou false
 || OR (OU)
 ! NOT (Não)
 
+```kotlin
 true && true = true
 true && false = false
 false && true = false
 false && false = false
+```
 
+```kotlin
 true || true = true
 true || false = true
 false || true = true
 false || false = false
+```
 
+```kotlin
 !true = false
 !false = true
+```
 
+```kotlin
 ex.
 1 > 2 && 'a' == 'a'
-// false
+// -> false
 
 10 != 1 && 5 <= 5
-// true
+// -> true
+```
 
 ## Estrutura condicional
 Conjunto de instruções (if/else) presentes na maioria das linguagens de programação que permitem executar instruções se uma determinada condição for verdadeira (true) e outras se for falsa (false).
 
+```kotlin
 if (idade >= 18) {
-	// Instrução executa se a condição for verdadeira
-	println("Você pode Dirigir")
-
+    // Instrução executa se a condição for verdadeira
+    println("Você pode Dirigir")
 } else {
-	// Instrução executa se a condição for falsa
-	println("Você não pode Dirigir")
-
+    // Instrução executa se a condição for falsa
+    println("Você não pode Dirigir")
 }
+```
 
 ## Estrutura de repetição
 Conjunto de instruções (for, while) presentes na maioria das linguagens de programação que permitem executar um bloco de códigos enquanto uma determinada condições for verdadeira.
-
+```kotlin
 val action = "Lave as mãos"
 
 for (n in 1..5) {
   println("action - $n")
 }
+```
