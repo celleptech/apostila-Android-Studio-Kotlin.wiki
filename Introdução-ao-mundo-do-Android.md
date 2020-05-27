@@ -5,7 +5,7 @@ A história do Android começa em uma empresa de mesmo nome fundada em 2003, a i
 Em 2007 o Android é finalmente revelado ao mundo mas sua versão 1.0 só saiu em 2008. A versão 1.5 é a primeira versão com nome de doce (Cupcake), desde então o sistema vem sofrendo diversas atualizações e atualmente é o sistema operacional mais utilizado no mundo.
 
 ### Conheça a história por trás de cada versão
-[Clique aqui](https://www.android.com/intl/pt_pt/history/#/marshmallow)
+Link: https://www.android.com/intl/pt_pt/history/#/marshmallow
 
 ### Faça um tour virtual pela sede da Google em Mountain View, California
-[Clique aqui](https://goo.gl/maps/sN119gNLs7e86GXh6)
+Link: https://goo.gl/maps/sN119gNLs7e86GXh6
