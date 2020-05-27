@@ -25,10 +25,36 @@ Link: https://developer.android.com/training/basics/firstapp/creating-project
 Link: https://developer.android.com/studio/intro
 
 ## Executando o App
+Veja seu App ganhar vida no seu dispositivo físico ou virtual.
 Link: https://developer.android.com/training/basics/firstapp/running-app
 
 ## Depuração
+Depurar significa identificar e corrigir os erros (bugs) no App.
 Link: https://developer.android.com/studio/debug
+
+## Arquivos de Recursos
+Estes arquivos detêm diferentes responsabilidades dentro do projeto.
+* manifests.xml
+* strings.xml
+* colors.xml
+* styles.xml
+
+## Layouts
+Os layouts definem a UI nas Activities do App (telas) e seguem uma estrutura hierárquica que acomoda todos os elementos gráficos (Botões, Campos de entrada de texto, Imagens, Rótulos, dentre outros).
+
+Link: https://developer.android.com/guide/topics/ui/declaring-layout
+
+## ConstraintLayout
+O ConstraintLayout foi incorporado ao Android Studio a partir da versão 3.0, é um contêiner que permite a construção de layouts complexos através de uma hierarquia plana.
+
+Link: https://developer.android.com/training/constraint-layout
+
+## Principais Unidades de Medida
+* `sp` (scale independent pixel/ escala independente de pixel), utilizada para fontes.
+* `dp` (density independent pixel/ densidade independente de pixel), utilizada pelos demais componentes.
+
+## Sistema de Cores Hexadecimal
+
 
 ## Publicação de App
 Para começar a publicar apps na loja do Google Play você precisa criar uma conta de desenvolvedor no Google Play Console e realizar o pagamento da taxa vitalícia de $25,00 dólares.
@@ -37,16 +63,3 @@ Caso você não queira ou não precise publicar seu app na loja do Google é pos
 
 Link: https://developer.android.com/studio/publish
 
-## O arquivo Manifests
-
-## Arquivos de Recursos
-
-## Principais Unidades de Medida
-
-
-## Sistema de Cores Hexadecimal
-
-## Widgets
-
-## ConstraintLayout
-Link: https://developer.android.com/training/constraint-layout
