@@ -34,10 +34,10 @@ Link: https://developer.android.com/studio/debug
 
 ## Arquivos de Recursos
 Estes arquivos detêm diferentes responsabilidades dentro do projeto.
-* manifests.xml
-* strings.xml
-* colors.xml
-* styles.xml
+* `manifests.xml` - principal arquivo de configuração do projeto
+* `strings.xml` - armazenas as strings (textos) do projeto
+* `colors.xml` - armazena as referências de cores do projeto
+* `styles.xml` - armazena o estilo principal do projeto e também as customizações
 
 ## Layouts
 Os layouts definem a UI nas Activities do App (telas) e seguem uma estrutura hierárquica que acomoda todos os elementos gráficos (Botões, Campos de entrada de texto, Imagens, Rótulos, dentre outros).
@@ -54,7 +54,13 @@ Link: https://developer.android.com/training/constraint-layout
 * `dp` (density independent pixel/ densidade independente de pixel), utilizada pelos demais componentes.
 
 ## Sistema de Cores Hexadecimal
+Este sistema utiliza 6 dígitos hexadecimais divididos em pares que correspondem as cores Red (vermelhor), Green (verde) e Blue (azul). O sistema hexadecimal possui 16 símbolos (0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F)
 
+* `#000000` -> Preto
+* `#FFFFFF` -> Branco
+* `#FF0000` -> Vermelho
+* `#00FF00` -> Verde
+* `#0000FF` -> Azul
 
 ## Publicação de App
 Para começar a publicar apps na loja do Google Play você precisa criar uma conta de desenvolvedor no Google Play Console e realizar o pagamento da taxa vitalícia de $25,00 dólares.
