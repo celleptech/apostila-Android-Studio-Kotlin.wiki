@@ -105,7 +105,8 @@ O sistema de tipos do Kotlin nos permite representar dados específico, como, n�
 
 ### Long	
 * Números inteiros de até 8 bytes
-* –9223372036854775808 a 9223372036854775807
+* Um detalhe no Kotlin é que os números do tipo Long devem terminar com um L maiúsculo.
+* –9223372036854775808L a 9223372036854775807L
 
 ### Float
 * Números decimais de até 4 bytes
