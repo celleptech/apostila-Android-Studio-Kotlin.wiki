@@ -7,7 +7,7 @@ Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, pode ser ut
 1. [Saída de dados](#Saída-de-dados)
 1. [Template String](#Template-String)
 1. [Tipos de Dados](#Tipos-de-Dados)
-1. [Inferência de tipo](#Inferencia-de-tipo)
+1. [Inferência de tipo](#Inferência-de-tipo)
 1. [Operadores Aritméticos](#Operadores-Aritméticos)
 1. [Operador de atribuição](#Operador-de-atribuição)
 1. [Operadores compostos de atribuição](#Operadores-compostos-de-atribuição)
