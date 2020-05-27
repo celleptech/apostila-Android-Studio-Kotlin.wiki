@@ -1,24 +1,33 @@
 O Android Studio é um ambiente integrado de desenvolvimento para plataforma Android, é totalmente gratuito e está disponível para Windows, Mac, Linux e ChromeOS. O Android Studio é baseado no IntelliJ desenvolvido pela JetBrains e veio para substituir o Eclipse (primeira IDE oficial de desenvolvimento nativo para Android).
 
-Para mais informações acesse o site oficial: [clique aqui](Instalação)
-
 **Conteúdo:**
 
-## Criando um AVD
-AVD é a abreviação de Android Virtual Device. O Android Studio utiliza o software QEMU para emular imagens de dispositivos virtuais, como celulares, tabletes, relógios e muito mais. Então caso você não tenha um dispositivo físico a mão, ainda sim será capaz de testar seus aplicativos.
+## Instalação
+O principal requisito para realizar nosso curso é ter o Android Studio instalado em seu computador
 
-1. 
+[Passo a passo](https://developer.android.com/studio/install)
+
+## Criando um AVD
+AVD é a abreviação de Android Virtual Device. O Android Studio utiliza o software QEMU para emular imagens de dispositivos virtuais, como smartphones, tablets, Wear OS, Android TV ou Android Automotive. Então caso você não tenha um dispositivo físico a mão, ainda sim será capaz de testar seus aplicativos.
+
+[Passo a passo](https://developer.android.com/studio/run/managing-avds?hl=pt-br)
 
 ## Habilitando as Opções do Desenvolvedor
-Você também pode testar seus aplicativos diretamente em dispositivos físicos, para isso basta habilitar as opções do desenvolvedor. Devido ao fato de cada fabricante poder modificar o Android, a maneira como habilitamos as opções do desenvolvedor pode variar, mas com algumas pesquisas na Web você será capaz de realizar esta tarefa.
+Você também pode testar seus aplicativos diretamente em dispositivos físicos, para isso basta habilitar as opções do desenvolvedor. A maneira como habilitamos as opções do desenvolvedor pode variar entre fabricantes e versões do Android.
 
+[Passo a passo](https://developer.android.com/studio/debug/dev-options?hl=pt-br)
 
+## Criando um projeto Android
+[Passo a passo](https://developer.android.com/training/basics/firstapp/creating-project)
 
-## Criando um Novo Projeto
+## Visão geral do Android Studio
+[Passo a passo](https://developer.android.com/studio/intro)
 
-## Teste e Depuração
+## Executando o App
+[Passo a passo](https://developer.android.com/training/basics/firstapp/running-app)
 
-## Conhecendo a IDE
+## Depuração
+[Passo a passo](https://developer.android.com/studio/debug)
 
 ## O arquivo Manifests
 
