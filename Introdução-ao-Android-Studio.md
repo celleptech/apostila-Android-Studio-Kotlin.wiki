@@ -18,6 +18,7 @@ Você também pode testar seus aplicativos diretamente em dispositivos físicos,
 [Passo a passo](https://developer.android.com/studio/debug/dev-options?hl=pt-br)
 
 ## Criando um projeto Android
+Durante este curso vamos trabalhar com a API 23: Android 6.0 (Marshmallow)
 [Passo a passo](https://developer.android.com/training/basics/firstapp/creating-project)
 
 ## Visão geral do Android Studio
@@ -29,15 +30,23 @@ Você também pode testar seus aplicativos diretamente em dispositivos físicos,
 ## Depuração
 [Passo a passo](https://developer.android.com/studio/debug)
 
+## Publicação de App
+Para começar a publicar apps na loja do Google Play você precisa criar uma conta de desenvolvedor no Google Play Console e realizar o pagamento da taxa vitalícia de $25,00 dólares.
+
+Caso você não queira ou não precise publicar seu app na loja do Google é possível disponibilizar o APK de seu App para download em um site, bastando na hora de instalar habilitar a instalação de fontes desconhecidas no smartphone.
+
+[Passo a passo](https://developer.android.com/studio/publish)
+
 ## O arquivo Manifests
 
 ## Arquivos de Recursos
 
 ## Principais Unidades de Medida
 
+
 ## Sistema de Cores Hexadecimal
 
 ## Widgets
 
-## ConstraintLayout 
+## ConstraintLayout
 
