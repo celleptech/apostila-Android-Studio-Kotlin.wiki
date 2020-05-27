@@ -1,4 +1,4 @@
-# Curso Desenvolvimento de Aplicativos Android Studio & Kotlin 32h
+## Desenvolvimento de Aplicativos Android Studio & Kotlin 32h
 
 ## Conteúdo
 1. [Introdução ao mundo do Android](https://github.com/celleptech/apostila-Android/wiki/Introdu%C3%A7%C3%A3o-ao-mundo-do-Android)
