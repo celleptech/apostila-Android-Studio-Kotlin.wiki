@@ -65,7 +65,11 @@ Este sistema utiliza 6 dígitos hexadecimais divididos em pares que correspondem
 ## Publicação de App
 Para começar a publicar apps na loja do Google Play você precisa criar uma conta de desenvolvedor no Google Play Console e realizar o pagamento da taxa vitalícia de $25,00 dólares.
 
-Caso você não queira ou não precise publicar seu app na loja do Google é possível disponibilizar o APK de seu App para download em um site, bastando na hora de instalar habilitar a instalação de fontes desconhecidas no smartphone.
+Caso você não queira ou não precise publicar seu app na loja do Google é possível disponibilizar o APK de seu App para download em um site, bastando na hora de instalar o app habilitar a instalação a partir de fontes desconhecidas no smartphone.
 
 Link: https://developer.android.com/studio/publish
 
+## Aprofundando seus conhecimentos no desenvolvimento de apps
+* [Codelabs](https://codelabs.developers.google.com/?cat=Android)
+* [Kotlin Bootcamp For Programmers](https://www.udacity.com/course/kotlin-bootcamp-for-programmers--ud9011)
+* [Developing Android Apps With Kotlin](https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012)
