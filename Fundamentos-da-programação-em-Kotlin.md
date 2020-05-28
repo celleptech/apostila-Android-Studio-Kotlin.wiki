@@ -323,7 +323,7 @@ for (vezes in 1..5) {
 }
 println("Enxágue as mãos")
 ```
-<a href="https://pl.kotl.in/sjZsCLPYP" target="_blank">Playground</a>
+[Run](https://pl.kotl.in/sjZsCLPYP){:target='_blank'}
 
 ```kotlin
 var maosSujas = true
