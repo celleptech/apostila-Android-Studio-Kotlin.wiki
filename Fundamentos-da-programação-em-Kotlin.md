@@ -323,6 +323,7 @@ for (vezes in 1..5) {
 }
 println("Enxágue as mãos")
 ```
+[Playground](https://pl.kotl.in/sjZsCLPYP)
 
 ```kotlin
 var maosSujas = true
