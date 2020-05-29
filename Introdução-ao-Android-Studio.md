@@ -49,7 +49,7 @@ Link: https://developer.android.com/studio/debug
 ## Arquivos de Recursos
 Estes arquivos detêm diferentes responsabilidades dentro do projeto.
 * `manifests.xml` - principal arquivo de configuração do projeto
-* `strings.xml` - armazenas as strings (textos) do projeto
+* `strings.xml` - armazena as strings (textos) do projeto
 * `colors.xml` - armazena as referências de cores do projeto
 * `styles.xml` - armazena o estilo principal do projeto e também as customizações
 
