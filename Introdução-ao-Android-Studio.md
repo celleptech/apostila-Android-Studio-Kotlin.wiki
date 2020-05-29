@@ -13,7 +13,6 @@ O Android Studio é um ambiente integrado de desenvolvimento para plataforma And
 1. [ConstraintLayout](#constraintlayout)
 1. [Principais unidades de medida](#principais-unidades-de-medida)
 1. [Sistema de cores hexadecimal](#sistema-de-cores-hexadecimal)
-1. [Publicação de App](#publicação-de-app)
 1. [Aprofundando seus conhecimentos no desenvolvimento de Apps](#aprofundando-seus-conhecimentos-no-desenvolvimento-de-apps)
 
 ## Instalação
@@ -75,13 +74,6 @@ Este sistema utiliza 6 dígitos hexadecimais divididos em pares que correspondem
 * `#FF0000` -> Vermelho
 * `#00FF00` -> Verde
 * `#0000FF` -> Azul
-
-## Publicação de App
-Para começar a publicar apps na loja do Google Play você precisa criar uma conta de desenvolvedor no Google Play Console e realizar o pagamento da taxa vitalícia de $25,00 dólares.
-
-Caso você não queira ou não precise publicar seu app na loja do Google é possível disponibilizar o APK de seu App para download em um site, bastando na hora de instalar o app habilitar a instalação a partir de fontes desconhecidas no smartphone.
-
-Link: https://developer.android.com/studio/publish
 
 ## Aprofundando seus conhecimentos no desenvolvimento de apps
 * [Codelabs](https://codelabs.developers.google.com/?cat=Android)
