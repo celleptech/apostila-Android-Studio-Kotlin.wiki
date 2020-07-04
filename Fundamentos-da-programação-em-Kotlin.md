@@ -1,5 +1,8 @@
 Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, pode ser utilizada para múltiplos propósitos e possui suporte a inferência de tipos. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, e em maio de 2019 foi anunciada pela Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
+Talk is cheap. Show me the code (Falar é fácil, mostre-me o código)
+Linux Torvalds
+
 **Conteúdo:**
 1. [Comentários](#Comentários)
 1. [Variável](#Variável)
