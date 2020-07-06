@@ -1,8 +1,12 @@
-O Android é um sistema operacional gratuito e de código fonte aberto para dispositivos móveis. Nasceu a partir de modificações no Kernel do Linux e o que muitos talvez não saibam é que o Android não foi criado pela Google.
+O Android é um sistema operacional gratuito e de código fonte aberto para dispositivos móveis, nasceu a partir de modificações no Kernel do Linux.
 
-A história do Android começa em uma empresa de mesmo nome fundada em 2003, a idéia inicial era usá-lo como um sistema operacional inteligente para câmeras digitais. Nesta época o Android não ia muito bem, pois apesar da ideia ser promissora não atraiu muitos investidores. O cenário muda para melhor em 2005 quando a Google adquire o Android, enquanto comprava algumas startups e patentes. 
+Diferente do que muitos podem pensar, a história do Android não começa com a Google, mas em uma pequena empresa chamada Android Inc. fundada em 2003. Inicialmente o Android era usado como um sistema operacional inteligente para câmeras digitais, mas logo seus idealizadores perceberam que o mercado não era promissor e passaram a focar no mercado mobile.
 
-Em 2007 o Android é finalmente revelado ao mundo mas sua versão 1.0 só saiu em 2008. A versão 1.5 é a primeira versão com nome de doce (Cupcake), desde então o sistema vem sofrendo diversas atualizações e atualmente é o sistema operacional mais utilizado no mundo.
+Em 2005 o gigante Google adquire a Android Inc. enquanto comprava algumas startups e patentes, e com isso, nasceu a divisão de pesquisa em tecnologia móvel da Google.
+
+Em 2007 o Android é finalmente revelado ao mundo mas sua versão 1.0 só saiu em 2008. A versão 1.5 lançada em 2009 é a primeira versão com nome de doce (Cupcake). Uma das explicações sobre o motivo das versões com nomes de doces, veio durante a apresentação do Android 4.4 KitKat, em 2013, a explicação é que o nome de doces está ligado ao fato de os smartphones e tablets Android adoçarem nossas vidas. Infelizmente a partir da versão 10, o Google descontinuou a prática de nomear versões do sistema com nomes de doce.
+
+Desde de seu lançamento comercial, o Android passou por diversas melhorias, e atualizações ao longo de cada nova versão, até se tornar o sistema operacional móvel mais utilizado no mundo.
 
 ### Conheça a história por trás de cada versão
 Link: https://www.android.com/intl/pt_pt/history/#/marshmallow
