@@ -8,17 +8,19 @@ Talk is cheap. Show me the code
 
 # Conteúdo
 1. [Comentários](#Comentários)
-1. [Variável](#Variável)
-1. [Constante](#Constante)
+1. [Variáveis](#Variáveis)
+1. [Constantes](#Constantes)
 1. [Saída de dados](#Saída-de-dados)
+1. [Concatenação](#Concatenação)
 1. [Template String](#Template-String)
 1. [Tipos de Dados](#Tipos-de-Dados)
 1. [Inferência de tipo](#Inferência-de-tipo)
+1. [Conversão de tipo](#conversão-de-tipo)
 1. [Operadores Aritméticos](#Operadores-Aritméticos)
 1. [Operador de atribuição](#Operador-de-atribuição)
 1. [Operadores compostos de atribuição](#Operadores-compostos-de-atribuição)
-1. [Operadores relacionais](#Operadores-relacionais)
 1. [Operadores de incremento e decremento](#Operadores-de-incremento-e-decremento)
+1. [Operadores relacionais](#Operadores-relacionais)
 1. [Operadores lógicos](#Operadores-lógicos)
 1. [Estrutura condicional](#Estrutura-condicional)
 1. [Estrutura de repetição](#Estrutura-de-repetição)
@@ -166,6 +168,23 @@ val altura: Double = 1.80
 val gameOver: Boolean = true
 ```
 
+## Conversão de tipo
+Em alguns casos pode ser necessário ter de converte um determinado tipo de dado para outro tipo, para isso utilize os métodos de conversão presentes nas varáveis através do "." ponto.
+
+```kotlin
+val a = "10"
+val b = "5"
+println(a.toInt() + b.toInt())
+// -> 15
+```
+
+```kotlin
+val a = 50
+val b = 50f
+println(a.toFloat() == b)
+// -> true
+```
+
 ## Operadores Aritméticos
 São os operadores da matemática.
 
@@ -225,24 +244,6 @@ println(y)
 // -> 9
 ```
 
-## Operadores relacionais
-Os operadores relacionais comparam o membro a esquerda com o membro a direita, e o resultado da comparação é um valor booleano (true ou false).
-
-* `==`	Igual à
-* `!=`	Diferente de
-* `>`	Maior que
-* `<`	Menor que
-* `>=`	Maior ou igual à
-* `<=`	Menor ou igual à
-
-```kotlin
-println("abacaxi"=="Abacaxi")
-// -> false
-
-println(10>5)
-// -> true
-```
-
 ## Operadores de incremento e decremento
 Aumentam ou diminuem em 1 (uma unidade) o valor da variável, podem ser usados para pré-incremento ou pós-incremento.
 
@@ -275,6 +276,24 @@ println(--y) // pré-decremento
 println(y)
 // -> 0
 // -> 0
+```
+
+## Operadores relacionais
+Os operadores relacionais comparam o membro a esquerda com o membro a direita, e o resultado da comparação é um valor booleano (true ou false).
+
+* `==`	Igual à
+* `!=`	Diferente de
+* `>`	Maior que
+* `<`	Menor que
+* `>=`	Maior ou igual à
+* `<=`	Menor ou igual à
+
+```kotlin
+println("abacaxi"=="Abacaxi")
+// -> false
+
+println(10>5)
+// -> true
 ```
 
 ## Operadores lógicos
@@ -362,18 +381,31 @@ if (clima == "chuva") {
 println("Vai trabalhar")
 ```
 
-## Estrutura condicional
+## Estrutura de repetição
 A instrução `for` executa um bloco de código determinado número de vezes.
 
 ```kotlin
-// Exemplo Lavando as mãos
-println("Espalhe o sabão sobre as mãos")
-
-// Utilização de range expression 1..5
+// Repetição com range expression 1..5
 for (vezes in 1..5) {
   println("Esfregue")
 }
 println("Enxágue as mãos")
+```
+
+```kotlin
+// Definindo os saltos
+for (vezes in 1 until 10 step 2) {
+  println(vezes)
+}
+// -> 1 3 5 7 9
+```
+
+```kotlin
+// Contagem regressiva
+for (vezes in 10 downTo 1) {
+  println(vezes)
+}
+// -> 10 9 8 7 6 5 4 3 2 1
 ```
 
 ## Lista
