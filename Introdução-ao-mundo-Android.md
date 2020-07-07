@@ -9,7 +9,10 @@ Em 2007 o Android é finalmente revelado ao mundo mas sua versão 1.0 só saiu e
 Desde de seu lançamento comercial, o Android passou por diversas melhorias, e atualizações ao longo de cada nova versão, até se tornar o sistema operacional móvel mais utilizado no mundo.
 
 ### Conheça a história por trás de cada versão
-Link: https://www.android.com/intl/pt_pt/history/#/marshmallow
+https://www.android.com/intl/pt_pt/history/#/marshmallow
 
 ### Faça um tour virtual pela sede da Google em Mountain View, California
-Link: https://goo.gl/maps/sN119gNLs7e86GXh6
+https://goo.gl/maps/sN119gNLs7e86GXh6
+
+### Documentação Android
+https://developer.android.com/guide
