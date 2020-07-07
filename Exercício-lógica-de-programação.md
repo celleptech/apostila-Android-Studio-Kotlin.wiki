@@ -11,7 +11,7 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 
 1. Desenvolva um algoritmo que calcule a média entre cinco valores
 
-1. Desenvolva um algoritmo que calcule o desconto na venda de uma produto
+1. Desenvolva um algoritmo que calcule o desconto na venda de um produto
 
 ## Nível 2
 1. Desenvolva um algoritmo que determine se uma pessoa é maior de idade ou não
