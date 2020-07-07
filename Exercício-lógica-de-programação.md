@@ -22,4 +22,6 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 
 1. Desenvolva um algoritmo que calcule o IMC de uma pessoa, imprima o valor do IMC e sua classificação
 
+1. Desenvolva um algoritmo que imprima qualquer tabuada
+
 1. Desenvolva um algoritmo que conte a quantidade de vogais em uma palavra
