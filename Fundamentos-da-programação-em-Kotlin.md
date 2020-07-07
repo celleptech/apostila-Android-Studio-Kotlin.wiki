@@ -426,3 +426,10 @@ capital.removeAt(3)
 println(capital)
 // -> [Distrito Federal, Paris, Washington, Roma, Buenos Aires]
 ``` 
+
+```kotlin
+// Iterando com sequência de caracteres
+for (letra in "Abacaxi"){
+    println(letra)
+}
+```
