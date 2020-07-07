@@ -1,9 +1,12 @@
-O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com suporte a inferência de tipos, além disso, pode ser utilizada para múltiplos propósitos e possui total interoperabilidade com Java. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, em maio de 2019 foi anunciada pelo Google como a linguagem preferida no desenvolvimento de Apps para o Android.
+O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com suporte a inferência de tipo, além disso, pode ser utilizada para múltiplos propósitos e possui total interoperabilidade com Java. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, em maio de 2019 foi anunciada pelo Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
-`Talk is cheap. Show me the code (Falar é fácil, mostre-me o código)`
+```
+Talk is cheap. Show me the code
+(Falar é fácil, mostre-me o código)
+```
 **Linux Torvalds**
 
-**Conteúdo:**
+# Conteúdo
 1. [Comentários](#Comentários)
 1. [Variável](#Variável)
 1. [Constante](#Constante)
@@ -19,7 +22,7 @@ O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com s
 1. [Operadores lógicos](#Operadores-lógicos)
 1. [Estrutura condicional](#Estrutura-condicional)
 1. [Estrutura de repetição](#Estrutura-de-repetição)
-1. [Listas](#Listas)
+1. [Lista](#Lista)
 
 ## Comentários
 Comentários não são interpretados pela linguagem e são utilizados para adicionar anotações no código. 
@@ -32,8 +35,8 @@ Multi-linha
 */
 ```
 
-## Variável
-É uma entidade que possui um nome e referência um valor que pode ser alterado ao longo da execução do código.
+## Variáveis
+São espaços de memória reservados para armazenar valores que podem mudar on longo da execução do código.
 ```kotlin
 // Declarando uma variável
 var logradouro = "R. C, nº 1972"
@@ -43,12 +46,12 @@ logradouro = "R. Java, nº 1996"
 logradouro = "R. Kotlin, nº 2016"
 ```
 
-## Constante
-Este tipo de variável é de apenas leitura por isso seu valor não pode ser alterado ao longo da execução do código.
+## Constantes
+São espaços de memória reservados para armazenar valores que não mudam on longo da execução do código.
 ```kotlin
 val tipoSanguineo = "O+"
 
-// Atribuir um novo valor resultará em erro
+// Tentar atribuir um novo valor resultará em erro
 tipoSanguineo = "O-"
 ```
 
@@ -69,26 +72,31 @@ println("Mundo")
 // -> Mundo
 ```
 
-## Template String
-Recurso moderno presente na linguagem Kotlin que permite interpolar texto estático com valores dinâmicos, é uma alternativa mais intuitiva a concatenação.
-
-Os valores dinâmicos são referenciados dentro da string (caracteres envoltos por aspas " ... ") pelo caracter $ (dólar/ cifrão).
+## Concatenação
+Permite combinar strings e valores dinâmicos para formar uma nova string.
 ```kotlin
 // Exemplo:
 var nome = "Cellia" 
 var idade = 31
 var peso = 75.8
 
-// Utilizando interpolação
+println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso)
+// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
+```
+
+## Template String
+Recurso moderno que permite combinar strings e valores dinâmicos para formar uma nova string, diferentemente da concatenação os valores dinâmicos são interpolados por meio do caracter "$" cifrão (ou dólar).
+
+```kotlin
+var nome = "Cellia" 
+var idade = 31
+var peso = 75.8
+
 println("Meu nome é $nome, minha idade $idade, meu peso $peso")
 // -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 
 // Expressões devem ser envoltas por chaves {}
 println("Minha idade é ${idade+1}")
-
-// Utilizando concatenação
-println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso )
-// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
 ```
 
 ## Tipos de Dados
@@ -98,7 +106,7 @@ O sistema de tipos do Kotlin nos permite representar dados específico, como, n�
 * Números Inteiros de até 1 byte
 * -128 a 127
 
-## Short
+### Short
 * Números inteiros de até 2 bytes
 * -32768 a 32767
 
@@ -108,11 +116,12 @@ O sistema de tipos do Kotlin nos permite representar dados específico, como, n�
 
 ### Long	
 * Números inteiros de até 8 bytes
-* Um detalhe no Kotlin é que os números do tipo Long devem terminar com um L maiúsculo.
+* No Kotlin números do tipo Long devem terminar com um L maiúsculo.
 * –9223372036854775808L a 9223372036854775807L
 
 ### Float
 * Números decimais de até 4 bytes
+* No Kotlin números do tipo Long devem terminar com um f minúsculo.
 * -3.4E+38 a +3.4E+38
 
 ### Double
@@ -130,26 +139,42 @@ O sistema de tipos do Kotlin nos permite representar dados específico, como, n�
 * Um único caracter envolto por aspas simples '...'
 * 'a'
 
-### Unit
-* Representa o tipo vazio. Corresponde ao tipo void no Java
-
 ## Inferência de tipo
 Kotlin é uma linguagem `fortemente tipada` mas que suporta `inferência de tipo`, isso significa que a linguagem consegue determinar automaticamente o tipo de dado em uma variável.
 
 ```kotlin
-// O Kotlin consegue determinar que a variável é do tipo String 
-var linguagem = "Python"
+// Utilização da inferência de tipo
+val linguagem = "Python" // String
+val letra = 'z'          // Char
+val idade = 80           // Byte
+val ano = 1998           // Int
+val distancia = 1000000L // Long
+val graus = 45.5f        // Float
+val altura = 1.80        // Double
+val gameOver = true      // Booelan
 ```
 
 ```kotlin
-// Definindo o tipo explicitamente
-var linguagem: String = "Ruby"
+// Tipagem statica
+val linguagem: String = "Python"
+val letra: Char = 'z'
+val idade: Byte = 80
+val ano: Int = 1998
+val distancia: Long = 1000000
+val graus: Float = 45.5f
+val altura: Double = 1.80
+val gameOver: Boolean = true
 ```
 
 ## Operadores Aritméticos
 São os operadores da matemática.
 
-Adição `+`, Subtração `-`, Multiplicação `*`, Divisão `/`, Módulo (Resto da divisão) `%`
+* `+` Adição
+* `-` Subtração
+* `*` Multiplicação
+* `/` Divisão
+* `%` Módulo (Resto da divisão)
+
 ```kotlin
 val a = 20
 val b = 5
@@ -171,32 +196,37 @@ println(10%2)
 // -> 0
 ```
 
-## Operador de atribuição
-O operador `=` é utilizado para atribuir valores
+## Operadores de atribuição
+
+* `=`
+* `+=` equivalente a: x = x + y
+* `-=` equivalente a: x = x - y	
+* `*=` equivalente a: x = x * y	
+* `/=` equivalente a: x = x / y	
+* `%=` equivalente a: x = x % y
 
 ```kotlin
 var sexo = 'F'
 ```
 
-## Operadores compostos de atribuição
-Estes operadores são na verdade atalhos.
-
-* `+=` equivalente a: x = x + y
-* `-=` equivalente a: x = x - y	
-* `*=` equivalente a: x = x * y	
-* `/=` equivalente a: x = x / y	
-* `%=` equivalente a: x = x % y	
-
 ```kotlin
 var x = 1
 
-x += 1
+x += 1 // equivalente a x = x + 1
 println(x)
 // -> 2
 ```
 
+```kotlin
+var y = 10
+
+y -= 1 // equivalente a y = y - 1
+println(y)
+// -> 9
+```
+
 ## Operadores relacionais
-Os operadores relacionais comparam o membro a esquerda com o membro a direita e o resultado da comparação é um valor booleano (true ou false).
+Os operadores relacionais comparam o membro a esquerda com o membro a direita, e o resultado da comparação é um valor booleano (true ou false).
 
 * `==`	Igual à
 * `!=`	Diferente de
@@ -214,34 +244,48 @@ println(10>5)
 ```
 
 ## Operadores de incremento e decremento
-Aumenta ou diminui em 1 (uma unidade) o valor da variável.
+Aumentam ou diminuem em 1 (uma unidade) o valor da variável, podem ser usados para pré-incremento ou pós-incremento.
 
 * `++` Incremento
 * `--` Decremento
 
 ```kotlin
-var y = 1
-y++
-println(y)
+var x = 1
+println(x++) // pós incremento
+println(x)
+// -> 1
+// -> 2
+
+var x = 1
+println(++x) // pré-incremento
+println(x)
+// -> 2
 // -> 2
 ```
 
 ```kotlin
-var y = 4
-y--
+var y = 1
+println(y--) // pós decremento
 println(y)
-// -> 3
+// -> 1
+// -> 0
+
+var y = 1
+println(--y) // pré-decremento
+println(y)
+// -> 0
+// -> 0
 ```
 
 ## Operadores lógicos
-Estes operadores permitem juntar expressões e submetê-las a operações lógicas, os resultados
-das operações lógicas também retornam valores do tipo Boolean (true ou false).
+Estes operadores permitem juntar expressões e submetê-las a operações lógicas, os resultados das operações lógicas também retornam valores Booleanos (true ou false).
 
 * `&&` Operador and (e)
 * `||` Operador or (ou)
 * `!` Operador not (não)
 
 ```kotlin
+// O operador AND retorna true apenas se ambas expressões retornarem true.
 true  && true  // -> true
 true  && false // -> false
 false && true  // -> false
@@ -249,6 +293,7 @@ false && false // -> false
 ```
 
 ```kotlin
+// O operador OR retorna true se qualquer uma das expressões retornar true.
 true  || true  // -> true
 true  || false // -> true
 false || true  // -> true
@@ -256,7 +301,7 @@ false || false // -> false
 ```
 
 ```kotlin
-// Faz a inversão do resultado
+// O operador NOT faz a inversão do resultado.
 !true  // -> false
 !false // -> true
 ```
@@ -273,14 +318,14 @@ false || false // -> false
 ```
 
 ## Estrutura condicional
-Conjunto de instruções `if`,`else if`, `else` presentes na maioria das linguagens de programação, permitem executar certas instruções se uma determinada condição for verdadeira `true` e outras caso seja falsa `false`.
+Conjunto de instruções `if`,`else if`, `else` presentes na maioria das linguagens de programação, permitem executar instruções se a condição for verdadeira e outra se for falsa.
 
 ```kotlin
 // if simples
 val clima = "chuva"
 
 if (clima == "chuva") {
-    // Instrução executa se a condição for verdadeira
+    // Instrução executada se a condição for verdadeira
     println("Leve um guarda-chuva")
 }
 
@@ -292,10 +337,10 @@ println("Vai trabalhar")
 val clima = "chuva de canivete"
 
 if (clima == "chuva") {
-    // Instrução executa se a condição for verdadeira
+    // Instrução executada se a condição for verdadeira
     println("Leve um guarda-chuva")
 } else {
-    // Instrução executa se a condição for falsa
+    // Instrução executada se a condição for falsa
     println("Clima desconhecido")
 }
 
@@ -317,40 +362,42 @@ if (clima == "chuva") {
 println("Vai trabalhar")
 ```
 
-## Estrutura de repetição
-Conjunto de instruções `for`, `while` presentes na maioria das linguagens de programação, permitem executar um bloco de códigos enquanto determinada condições for verdadeira.
+## Estrutura condicional
+A instrução `for` executa um bloco de código determinado número de vezes.
+
 ```kotlin
+// Exemplo Lavando as mãos
 println("Espalhe o sabão sobre as mãos")
+
+// Utilização de range expression 1..5
 for (vezes in 1..5) {
   println("Esfregue")
 }
 println("Enxágue as mãos")
 ```
-[Run](https://pl.kotl.in/sjZsCLPYP)
 
-```kotlin
-var maosSujas = true
-
-println("Espalhe o sabão sobre as mãos")
-while (maosSujas) {
-  println("Esfregue")
-  // caso maosSujas nunca seja false entraremos em um loop infinito
-}
-println("Enxágue as mãos")
-```
-
-## Listas
-Também conhecidas como `arrays` ou `vetores`, são listas de valores ordenados por um índice numérico iniciado em 0 `zero`. 
+## Lista
+Coleção de itens ordenados, cada item na lista ocupa uma posição numérica iniciada em 0.
 
 ```kotlin
 // Definindo uma lista
-val capital = arrayOf("Distrito Federal", "Paris", "Washington", "Pequim", "Roma")
+val capital = arrayListOf("Distrito Federal", "Paris", "Washington", "Pequim", "Roma")
 
-// Acessando determinado índice na lista
+// Acessando o índice 1 na lista
 println(capital[1])
 // -> Paris
 
+// Obtendo o tamanho da lista
+println(capital.size)
+// -> 5
+
+// Adicionando itens na lista
+capital.add("Buenos Aires")
+
+// Removendo itens na lista
+capital.removeAt(3)
+
 // Imprimindo o conteúdo da lista
 println(capital)
-// -> [Distrito Federal, Paris, Washington, Pequim, Roma]
+// -> [Distrito Federal, Paris, Washington, Roma, Buenos Aires]
 ``` 
