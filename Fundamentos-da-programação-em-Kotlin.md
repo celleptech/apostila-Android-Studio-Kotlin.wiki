@@ -5,7 +5,6 @@ O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com s
 # Conteúdo
 1. [Comentários](#Comentários)
 1. [Variáveis](#Variáveis)
-1. [Constantes](#Constantes)
 1. [Saída de dados](#Saída-de-dados)
 1. [Concatenação](#Concatenação)
 1. [Template String](#Template-String)
@@ -33,18 +32,19 @@ Multi-linha
 ```
 
 ## Variáveis
-São espaços de memória reservados para armazenar valores que podem mudar on longo da execução do código.
+São espaços de memória reservados para armazenar valores, existem dois tipos de variáveis.
+
+### Mutáveis - que podem mudar on longo da execução do código.
 ```kotlin
 // Declarando uma variável
-var logradouro = "R. C, nº 1972"
+logradouro = "R. Java, nº 1996"
 
 // Alterando seu valor
-logradouro = "R. Java, nº 1996"
 logradouro = "R. Kotlin, nº 2016"
+println(logradouro)
 ```
 
-## Constantes
-São espaços de memória reservados para armazenar valores que não mudam on longo da execução do código.
+### Imutáveis - que não mudam on longo da execução do código.
 ```kotlin
 val tipoSanguineo = "O+"
 
