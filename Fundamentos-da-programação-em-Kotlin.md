@@ -37,7 +37,7 @@ São espaços de memória reservados para armazenar valores, existem dois tipos 
 ### Mutáveis - que podem mudar on longo da execução do código.
 ```kotlin
 // Declarando uma variável
-logradouro = "R. Java, nº 1996"
+var logradouro = "R. Java, nº 1996"
 
 // Alterando seu valor
 logradouro = "R. Kotlin, nº 2016"
