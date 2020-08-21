@@ -1,25 +1,28 @@
 O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com suporte a inferência de tipo, além disso, pode ser utilizada para múltiplos propósitos e possui total interoperabilidade com Java. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, em maio de 2019 foi anunciada pelo Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
-
 * [https://kotlinlang.org](https://kotlinlang.org)
 
-# Conteúdo
+**Fundamentos da programação em Kotlin I**
 1. [Comentários](#Comentários)
 1. [Variáveis](#Variáveis)
 1. [Saída de dados](#Saída-de-dados)
-1. [Concatenação](#Concatenação)
-1. [Template String](#Template-String)
 1. [Tipos de Dados](#Tipos-de-Dados)
 1. [Inferência de tipo](#Inferência-de-tipo)
-1. [Conversão de tipo](#conversão-de-tipo)
+1. [Concatenação](#Concatenação)
+1. [Template String](#Template-String)
 1. [Operadores Aritméticos](#Operadores-Aritméticos)
-1. [Operadores de atribuição](#Operadores-de-atribuição)
-1. [Operadores de incremento e decremento](#Operadores-de-incremento-e-decremento)
+
+**Fundamentos da programação em Kotlin II**
+1. [Funções](#Funções)
 1. [Operadores relacionais](#Operadores-relacionais)
 1. [Operadores lógicos](#Operadores-lógicos)
 1. [Estrutura condicional](#Estrutura-condicional)
-1. [Estrutura de repetição](#Estrutura-de-repetição)
+1. [Estrutura de repetição for](#Estrutura-de-repetição-for)
 1. [Lista](#Lista)
+
+**Fundamentos da programação em Kotlin III**
+1. [Orientação a objetos](#Orientação-a-objetos)
+1. [Conversão de tipo](#conversão-de-tipo)
 
 ## Comentários
 Comentários são anotações por tanto não são interpretados como código
@@ -267,7 +270,7 @@ false || false // -> false
 ```
 
 ## Estrutura condicional
-Conjunto de instruções que nos permite executar instruções se uma determinada condição for verdadeira e outras se for falsa.
+Conjunto de instruções que nos permite executar instruções se uma determinada condição for verdadeira e outras instruções se for falsa.
 
 ```kotlin
 // if simples
@@ -311,7 +314,7 @@ A instrução `for`  é usada para atravessar uma estrutura de dados iteraveis (
 ```kotlin
 // Podemos criar uma estrutura iteravel usando a range expression inicio..fim
 for (vezes in 1..5) {
-  println("Esfregue")
+  println("Esfregue $vezes")
 }
 println("Enxágue as mãos")
 ```
@@ -333,7 +336,7 @@ for (vezes in 10 downTo 1) {
 ```
 
 ## Lista
-Uma lista é uma coleção de elementos ordenados por um índice, cada elemento na lista ocupa uma posição numérica iniciada pelo índice zero.
+Uma lista é uma coleção de elementos ordenados por índices, cada elemento na lista ocupa uma posição numérica iniciada pelo índice zero.
 
 ```kotlin
 // Definindo uma lista
@@ -342,6 +345,8 @@ val capitais = arrayListOf("Distrito Federal", "Paris", "Washington", "Pequim", 
 // Acessando o índice 1 na lista
 println(capitais[1])
 // -> Paris
+println(capitais[4])
+// -> Roma
 
 // Obtendo o tamanho da lista
 println(capitais.size)
@@ -366,19 +371,105 @@ for (capital in capitais){
 ```
 
 ## Orientação a Objetos
+A orientação a objetos é simplesmente um modo de pensar e estruturar programas. Na programação existem outros modos além da orientação a objetos, e são chamados de **paradigmas de programação**.
+
+A programação orientada a objetos foi criada tendo como base a construção de objetos do mundo real, então se pensarmos em um carro, podemos descrevê-lo programaticamente da seguinte forma:
 
 ### Classe
+A classe seria um protótipo ou molde para construção de objetos do tipo carro.
+
+```kotlin
+class Carro {
+	// Corpo da classe
+}
+```
 
 ### Atributos e métodos
+Um carro realiza algumas ações e também possui características.
 
-### Construtor
+```kotlin
+// Na orientação a objetos as caracteristicas são chamadas de atributos
+// Neste exemplo os atributos estão definidos dentros do construtor da classe (parênteses)
+class Carro(var cor: String, var fabricante: String) {
+	// E as ações de métodos
+	fun buzinar() {
+		println("Bi bi")
+	} 
+}
+```
+### Instância
+Instanciar a classe carro significa transformá-la em um objeto.
+```kotlin
+// A variável brasilia agora se torna um carro, por tanto tem os atributos e métodos de um.
+val brasilia = Carro("Amarelo", "Volkswagen")
+brasilia.buzinar()
+println("cor: ${brasilia.cor}, fabricante: ${brasilia.fabricante}")
+
+// Outros carros também podem ser construídos a partir do mesmo molde.
+val mustang = Carro("Vermelho", "Ford")
+mustang.buzinar()
+println("cor: ${mustang.cor}, fabricante: ${mustang.fabricante}")
+```
 
 ### Herança
+Agora vamos construir um protótipo de carro diferente, mas sem descartar o atual `Carro`. 
+```kotlin
+// Em Kotlin usamos a palavra reservada open para indicar que uma classe pode ser herdada por outra
+open class Carro(var cor: String, var fabricante: String) {
+            
+    fun buzinar() {
+        println("Bi bi")
+    }
+    
+}
 
+// Dessa forma a classe CarroEletrico herda os atributos e métodos da classe Carro
+class CarroEletrico(cor: String, fabricante: String) : Carro(cor, fabricante) {
+
+    fun pilotoAutomatico() {
+        println("Piloto automático ligado")
+	}
+	
+}
+
+// A empresa Tesla é conhecida por seus carros elétricos com design futuristico
+val cybertruck = CarroEletrico("Práta", "Tesla")
+cybertruck.buzinar()
+cybertruck.pilotoAutomatico()
+println("cor: ${cybertruck.cor}, fabricante: ${cybertruck.fabricante}")
+```
 ### Sobrescrita de métodos
+Até agora tudo certo com o novo protótipo, a não ser pelo barulho da buzina que precisa ser diferente.
 
+```kotlin
+open class Carro(var cor: String, var fabricante: String) {
+
+	// Para ser sobrescrito este método também precisa ser marcado com a palavra reservada open
+	open fun buzinar() {
+	    println("Bi bi")
+	}
+
+}
+
+class CarroEletrico(cor: String, fabricante: String) : Carro(cor, fabricante) {
+	fun pilotoAutomatico() {
+	    println("Piloto automático ligado")
+	}
+
+	// Vamos sobreescrever (modificar) o método buzinar para que fique da maneira que queremos
+	override fun buzinar() {
+	    println("Fon Fon")
+	}
+
+}
+
+val cybertruck = CarroEletrico("Práta", "Tesla")
+cybertruck.buzinar()
+cybertruck.pilotoAutomatico()
+println("cor: ${cybertruck.cor}, fabricante: ${cybertruck.fabricante}")
+```
 ## Conversão de tipo
-É importante destacar que os tipos de dados em Kotlin são objetos que possuem funções e propriedades embutidas, por tanto todos os tipos possuem as seguinte funções para converter de tipo:
+É importante destacar que os tipos de dados em Kotlin são objetos com funções e propriedades embutidas, por tanto todos os tipos possuem as seguinte funções para conversão de tipo:
 
 * toByte()
 * toShort()
@@ -394,7 +485,11 @@ for (capital in capitais){
 val a = "10"
 val b = "5"
 
-// Aqui convertemos as duas para o tipo Int e realizamos a soma das duas
+// Aqui convertemos as duas para o tipo Int e realizamos a soma de ambas
 println(a.toInt() + b.toInt())
 // -> 15
+
+// Sem conversão de tipo
+println(a + b)
+// -> 105
 ```
