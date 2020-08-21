@@ -1,6 +1,7 @@
 O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com suporte a inferência de tipo, além disso, pode ser utilizada para múltiplos propósitos e possui total interoperabilidade com Java. Criada pela JetBrains, está presente no Android Studio desde outubro de 2017, em maio de 2019 foi anunciada pelo Google como a linguagem preferida no desenvolvimento de Apps para o Android.
 
-[https://kotlinlang.org](https://kotlinlang.org)
+
+* [https://kotlinlang.org](https://kotlinlang.org)
 
 # Conteúdo
 1. [Comentários](#Comentários)
@@ -21,39 +22,42 @@ O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com s
 1. [Lista](#Lista)
 
 ## Comentários
-Comentários não são interpretados pela linguagem e são utilizados para adicionar anotações no código. 
+Comentários são anotações por tanto não são interpretados como código
 ```kotlin
-// Comentário de uma linha
+// Este é um comentário de uma linha
 
 /*
-Comentário
-Multi-linha
+Este é um
+comentário
+de multiplas linhas
 */
 ```
 
 ## Variáveis
-São espaços de memória reservados para armazenar valores, existem dois tipos de variáveis.
+São espaços reservados na memória do dispositivo para armazenar valores. Cada variável deve possuir um nome único que será seu identificador. Em Kotlin temos dois tipos de variáveis `mutáveis` e `imutáveis`.
 
-### Mutáveis - que podem mudar on longo da execução do código.
+### Mutáveis
+São variáveis declaradas com a palavra reservada `var` e podem mudar de valor ao longo da execução do programa.
 ```kotlin
-// Declarando uma variável
-var logradouro = "R. Java, nº 1996"
+// Declarando uma variável mutável e atribuindo um valor
+var fruta = "pera"
 
 // Alterando seu valor
-logradouro = "R. Kotlin, nº 2016"
-println(logradouro)
+fruta = "maçã"
 ```
 
-### Imutáveis - que não mudam on longo da execução do código.
+### Imutáveis
+São variáveis declaradas com a palavra reservada `val` e não mudam de valor ao longo da execução do programa.
 ```kotlin
+// Declarando uma variável imutável e atribuindo um valor
 val tipoSanguineo = "O+"
 
-// Tentar atribuir um novo valor resultará em erro
+// Tentar alterar o valor resultará em um erro
 tipoSanguineo = "O-"
 ```
 
 ## Saída de dados
-As funções `print()` e `println()` permitem escrever dados no console.
+Kotlin fornece duas funções que nos permitem escrever dados no console.
 ```kotlin
 // Escreve no console sem quebra de linha
 print("Olá, ")
@@ -67,6 +71,63 @@ println("Olá, ")
 println("Mundo")
 //> Olá, 
 // -> Mundo
+```
+
+## Tipos de Dados
+Representam os tipos fundamentais da linguagem e podem ser divididos em categorias. É importante lembrar que os tipos possui limitações quanto ao tamanho da informação que podem armazenar.
+
+### Inteiro
+| Tipo | Valores Mínimo | Valor Máximo | Tamanho (bits) |
+| - | - | - | - |
+| Byte | -128 | 127 | 8 bits |
+| Short | -32768 | 32767 | 16 bits |
+| Int | –2147483648 | 2147483647 | 32 bits |
+| Long | –9223372036854775808L | 9223372036854775807L | 64 bits |
+
+### Decimal
+| Tipo | Valores Mínimo | Valor Máximo | Tamanho (bits) |
+| - | - | - | - |
+| Float | 1.4E-45 | 3.4028235E38 | 32 bits |
+| Double | 4.9E-324 | 1.7976931348623157E308 | 64 bits |
+
+### Caractere
+| Tipo | Valores Mínimo | Valor Máximo | Tamanho (bits) |
+| - | - | - | - |
+| Char | -128 | 127 | 8 bits |
+
+### Boolean	
+| Tipo | Valores Mínimo | Valor Máximo | Tamanho (bits) |
+| - | - | - | - |
+| Boolean | true | false | 1 bit |
+
+### String
+É um tipo de dado composto por uma sequência de caracteres, por tanto não tem um limite definido.
+
+```kotlin
+// Definindo os tipos de forma explícita
+val linguagem: String = "Python"
+val letra: Char = 'z'
+val idade: Byte = 80
+val ano: Int = 1998
+val distancia: Long = 1000000L
+val graus: Float = 45.5f
+val altura: Double = 1.80
+val gameOver: Boolean = true
+```
+
+## Inferência de tipo
+Kotlin consegue determinar automaticamente o tipo de dado em uma variável no momento de sua atribuição.
+
+```kotlin
+// Utiliza a inferência de tipo para determinar o tipo de dado
+val linguagem = "Python" // String
+val letra = 'z'          // Char
+val idade = 80           // Byte
+val ano = 1998           // Int
+val distancia = 1000000L // Long
+val graus = 45.5f        // Float
+val altura = 1.80        // Double
+val gameOver = true      // Booelan
 ```
 
 ## Concatenação
@@ -96,90 +157,6 @@ println("Meu nome é $nome, minha idade $idade, meu peso $peso")
 println("Minha idade é ${idade+1}")
 ```
 
-## Tipos de Dados
-O sistema de tipos do Kotlin nos permite representar dados específico, como, números inteiros, decimais, sequencia de caracteres, booleanos dentre outros.
-
-### Byte
-* Números Inteiros de até 1 byte
-* -128 a 127
-
-### Short
-* Números inteiros de até 2 bytes
-* -32768 a 32767
-
-### Int
-* Números inteiros de até 4 bytes
-* –2147483648 a 2147483647
-
-### Long	
-* Números inteiros de até 8 bytes
-* No Kotlin números do tipo Long devem terminar com um L maiúsculo.
-* –9223372036854775808L a 9223372036854775807L
-
-### Float
-* Números decimais de até 4 bytes
-* No Kotlin números do tipo Long devem terminar com um f minúsculo.
-* -3.4E+38 a +3.4E+38
-
-### Double
-* Números decimais de até 8 bytes
-* -1.7E+308 a +1.7E+308
-
-### Boolean	
-* Valores true ou false
-
-### String
-* Sequência de caracteres envolta por aspas "..."
-* "Hello, world!!!"
-
-### Char
-* Um único caracter envolto por aspas simples '...'
-* 'a'
-
-## Inferência de tipo
-Kotlin é uma linguagem `fortemente tipada` mas que suporta `inferência de tipo`, isso significa que a linguagem consegue determinar automaticamente o tipo de dado em uma variável.
-
-```kotlin
-// Utilização da inferência de tipo
-val linguagem = "Python" // String
-val letra = 'z'          // Char
-val idade = 80           // Byte
-val ano = 1998           // Int
-val distancia = 1000000L // Long
-val graus = 45.5f        // Float
-val altura = 1.80        // Double
-val gameOver = true      // Booelan
-```
-
-```kotlin
-// Tipagem statica
-val linguagem: String = "Python"
-val letra: Char = 'z'
-val idade: Byte = 80
-val ano: Int = 1998
-val distancia: Long = 1000000
-val graus: Float = 45.5f
-val altura: Double = 1.80
-val gameOver: Boolean = true
-```
-
-## Conversão de tipo
-Em alguns casos pode ser necessário ter de converte um determinado tipo de dado para outro tipo, para isso utilize os métodos de conversão presentes nas varáveis através do "." ponto.
-
-```kotlin
-val a = "10"
-val b = "5"
-println(a.toInt() + b.toInt())
-// -> 15
-```
-
-```kotlin
-val a = 50
-val b = 50f
-println(a.toFloat() == b)
-// -> true
-```
-
 ## Operadores Aritméticos
 São os operadores da matemática.
 
@@ -202,76 +179,34 @@ println(10+(2*5))
 // -> 20
 ```
 
-```kotlin
-println(10/2)
-// -> 5
-
-println(10%2)
-// -> 0
-```
-
-## Operadores de atribuição
-
-* `=`
-* `+=` equivalente a: x = x + y
-* `-=` equivalente a: x = x - y	
-* `*=` equivalente a: x = x * y	
-* `/=` equivalente a: x = x / y	
-* `%=` equivalente a: x = x % y
+## Funções
+Funções são muito úteis, pois permitem quebrar o código em pequenos blocos de código reutilizáveis. Em Kotlin as funções são declaradas com a palavra reservada `fun`.
 
 ```kotlin
-var sexo = 'F'
+// Exemplo de uma simples função
+fun dizerOla() {
+	println("Olá")
+}
+
+// E para executar a função precisamos realizar uma chamada a mesma
+dizerOla()
+// -> Olá
 ```
 
 ```kotlin
-var x = 1
+// Exemplo de uma função que soma dois valores
+fun somar(valor1: Int, valor2: Int): Int {
+	return valor1 + valor2
+}
 
-x += 1 // equivalente a x = x + 1
-println(x)
-// -> 2
+// E para executar a função precisamos realizar uma chamada a mesma
+println(somar(5,3))
+// -> 8
 ```
-
-```kotlin
-var y = 10
-
-y -= 1 // equivalente a y = y - 1
-println(y)
-// -> 9
-```
-
-## Operadores de incremento e decremento
-Aumentam ou diminuem em 1 (uma unidade) o valor da variável, podem ser usados para pré-incremento ou pós-incremento.
-
-* `++` Incremento
-* `--` Decremento
-
-```kotlin
-var x = 1
-println(x++) // pós incremento
-println(x)
-// -> 1
-// -> 2
-
-var x = 1
-println(++x) // pré-incremento
-println(x)
-// -> 2
-// -> 2
-```
-
-```kotlin
-var y = 1
-println(y--) // pós decremento
-println(y)
-// -> 1
-// -> 0
-
-var y = 1
-println(--y) // pré-decremento
-println(y)
-// -> 0
-// -> 0
-```
+* As chaves { ... } são importantes e servem para delimitar o escopo (ou bloco de código) da função, ou seja, as instruções que a função deve executar.
+* Os elementos dentro dos parênteses são chamados de parâmetros, e são como variáveis que só existem dentro do escopo da função que os declarou. Não há limite de parâmetros que uma função pode ter.
+* Os dois pontos após o fechamento do parênteses seguido pelo tipo de dado `: Int` indica o tipo de retorno da função. Em Kotlin funções que retornam valores precisam dizer seu tipo de retorno.
+* As funções só devem retornar valores quando necessário, um bom exemplo é a função `main( )` que não retorna nenhum valor.
 
 ## Operadores relacionais
 Os operadores relacionais comparam o membro a esquerda com o membro a direita, e o resultado da comparação é um valor booleano (true ou false).
@@ -332,7 +267,7 @@ false || false // -> false
 ```
 
 ## Estrutura condicional
-Conjunto de instruções `if`,`else if`, `else` presentes na maioria das linguagens de programação, permitem executar instruções se a condição for verdadeira e outra se for falsa.
+Conjunto de instruções que nos permite executar instruções se uma determinada condição for verdadeira e outras se for falsa.
 
 ```kotlin
 // if simples
@@ -342,8 +277,6 @@ if (clima == "chuva") {
     // Instrução executada se a condição for verdadeira
     println("Leve um guarda-chuva")
 }
-
-println("Vai trabalhar")
 ```
 
 ```kotlin
@@ -357,8 +290,6 @@ if (clima == "chuva") {
     // Instrução executada se a condição for falsa
     println("Clima desconhecido")
 }
-
-println("Vai trabalhar")
 ```
 
 ```kotlin
@@ -372,15 +303,13 @@ if (clima == "chuva") {
 } else {
     println("Clima desconhecido")
 }
-
-println("Vai trabalhar")
 ```
 
-## Estrutura de repetição
-A instrução `for` executa um bloco de código determinado número de vezes.
+## Estrutura de repetição for
+A instrução `for`  é usada para atravessar uma estrutura de dados iteraveis (que podem ser repetidos). 
 
 ```kotlin
-// Repetição com range expression 1..5
+// Podemos criar uma estrutura iteravel usando a range expression inicio..fim
 for (vezes in 1..5) {
   println("Esfregue")
 }
@@ -388,7 +317,7 @@ println("Enxágue as mãos")
 ```
 
 ```kotlin
-// Definindo os saltos
+// Podemos definir o início, o fim e os saltos
 for (vezes in 1 until 10 step 2) {
   println(vezes)
 }
@@ -404,34 +333,56 @@ for (vezes in 10 downTo 1) {
 ```
 
 ## Lista
-Coleção de itens ordenados, cada item na lista ocupa uma posição numérica iniciada em 0.
+Uma lista é uma coleção de elementos ordenados por um índice, cada elemento na lista ocupa uma posição numérica iniciada pelo índice zero.
 
 ```kotlin
 // Definindo uma lista
-val capital = arrayListOf("Distrito Federal", "Paris", "Washington", "Pequim", "Roma")
+val capitais = arrayListOf("Distrito Federal", "Paris", "Washington", "Pequim", "Roma")
 
 // Acessando o índice 1 na lista
-println(capital[1])
+println(capitais[1])
 // -> Paris
 
 // Obtendo o tamanho da lista
-println(capital.size)
+println(capitais.size)
 // -> 5
 
 // Adicionando itens na lista
-capital.add("Buenos Aires")
+capitais.add("Buenos Aires")
 
 // Removendo itens na lista
-capital.removeAt(3)
+capitais.removeAt(3)
 
 // Imprimindo o conteúdo da lista
-println(capital)
+println(capitais)
 // -> [Distrito Federal, Paris, Washington, Roma, Buenos Aires]
 ``` 
 
 ```kotlin
-// Iterando com sequência de caracteres
-for (letra in "Abacaxi"){
-    println(letra)
+// Iterando com os elementos na lista
+for (capital in capitais){
+    println(capital)
 }
+```
+
+## Conversão de tipo
+É importante destacar que os tipos de dados em Kotlin são objetos que possuem funções e propriedades embutidas, por tanto todos os tipos possuem as seguinte funções para converter de tipo:
+
+* toByte()
+* toShort()
+* toInt()
+* toLong()
+* toFloat()
+* toDouble()
+* toChar()
+* toString()
+
+```kotlin
+// Aqui declaramos duas variáveis do tipo String
+val a = "10"
+val b = "5"
+
+// Aqui convertemos as duas para o tipo Int e realizamos a soma das duas
+println(a.toInt() + b.toInt())
+// -> 15
 ```
