@@ -365,6 +365,18 @@ for (capital in capitais){
 }
 ```
 
+## Orientação a Objetos
+
+### Classe
+
+### Atributos e métodos
+
+### Construtor
+
+### Herança
+
+### Sobrescrita de métodos
+
 ## Conversão de tipo
 É importante destacar que os tipos de dados em Kotlin são objetos que possuem funções e propriedades embutidas, por tanto todos os tipos possuem as seguinte funções para converter de tipo:
 
