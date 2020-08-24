@@ -137,24 +137,24 @@ val gameOver = true      // Booelan
 Permite combinar strings e valores dinâmicos para formar uma nova string.
 ```kotlin
 // Exemplo:
-var nome = "Cellia" 
+var nome = "Fulano" 
 var idade = 31
 var peso = 75.8
 
 println("Meu nome é " +  nome + ", minha idade " + idade + ", meu peso " + peso)
-// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
+// -> Meu nome é Fulano, minha idade 31, meu peso 75.8
 ```
 
 ## Template String
 Recurso moderno que permite combinar strings e valores dinâmicos para formar uma nova string, diferentemente da concatenação os valores dinâmicos são interpolados por meio do caracter "$" cifrão (ou dólar).
 
 ```kotlin
-var nome = "Cellia" 
+var nome = "Fulano" 
 var idade = 31
 var peso = 75.8
 
 println("Meu nome é $nome, minha idade $idade, meu peso $peso")
-// -> Meu nome é Cellia, minha idade 31, meu peso 75.8
+// -> Meu nome é Fulano, minha idade 31, meu peso 75.8
 
 // Expressões devem ser envoltas por chaves {}
 println("Minha idade é ${idade+1}")
