@@ -1,19 +1,23 @@
 Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de programação a seguir.
 
-## Nível 1 
-1. Desenvolva um algoritmo que retorne o valor ao quadrado de um número
+## Nível I
+1. Desenvolva um algoritmo que armazene seu nome em uma variável e imprima a mensagem "Olá, [nome]" utilizando a **Concatenação** ou **Template String**
 
-1. Desenvolva um algoritmo que retorne o dobro de um número
+1. Desenvolva um algoritmo com duas variáveis do tipo **Double** e imprima a soma das mesmas
 
-1. Desenvolva um algoritmo que retorne o antecessor e o sucessor de um número
+1. Desenvolva um algoritmo que imprima o valor ao quadrado de um número
 
-1. Desenvolva um algoritmo que calcule o total de dias em 7 meses, considerando que cada mês tenha 30 dias
+1. Desenvolva um algoritmo que imprima o dobro de um número
 
-1. Desenvolva um algoritmo que calcule a média entre cinco valores
+1. Desenvolva um algoritmo que imprima o antecessor e o sucessor de um número
+
+1. Desenvolva um algoritmo que calcule e imprima o total de dias em 7 meses, considerando que cada mês tenha 30 dias
+
+1. Desenvolva um algoritmo que calcule e imprima a média das cinco notas de um aluno
 
 1. Desenvolva um algoritmo que calcule o desconto na venda de um produto
 
-## Nível 2
+## Nível II
 1. Desenvolva um algoritmo que determine se uma pessoa é maior de idade ou não
 
 1. Desenvolva um algoritmo que identifique se um determinado número inteiro é par ou ímpar
