@@ -25,7 +25,7 @@ O Kotlin é uma linguagem moderna, multiplataforma, fortemente tipada, mas com s
 1. [Conversão de tipo](#conversão-de-tipo)
 
 ## Comentários
-Comentários são anotações por tanto não são interpretados como código
+Comentários são anotações, por tanto não são interpretados como código
 ```kotlin
 // Este é um comentário de uma linha
 
