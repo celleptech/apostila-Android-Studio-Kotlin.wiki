@@ -9,11 +9,13 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 
 1. Desenvolva um algoritmo que imprima o dobro de um número
 
-1. Desenvolva um algoritmo que imprima o antecessor e o sucessor de um número
+1. Desenvolva um algoritmo que utilize os operadores aritméticos e imprima o antecessor e o sucessor de um número
 
 1. Desenvolva um algoritmo que calcule e imprima o total de dias em 7 meses, considerando que cada mês tenha 30 dias
 
 1. Desenvolva um algoritmo que calcule e imprima a média das cinco notas de um aluno
+
+1. Desenvolva um algoritmo que converta metros para centímetros e imprima o resultado
 
 1. Desenvolva um algoritmo que calcule o desconto na venda de um produto
 
