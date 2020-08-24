@@ -209,7 +209,7 @@ println(somar(5,3))
 * As chaves { ... } são importantes e servem para delimitar o escopo (ou bloco de código) da função, ou seja, as instruções que a função deve executar.
 * Os elementos dentro dos parênteses são chamados de parâmetros, e são como variáveis que só existem dentro do escopo da função que os declarou. Não há limite de parâmetros que uma função pode ter.
 * Os dois pontos após o fechamento do parênteses seguido pelo tipo de dado `: Int` indica o tipo de retorno da função. Em Kotlin funções que retornam valores precisam dizer seu tipo de retorno.
-* As funções só devem retornar valores quando necessário, um bom exemplo é a função `main( )` que não retorna nenhum valor.
+* As funções só devem retornar valores quando necessário, um bom exemplo é a função `dizerOla( )` que não retorna nenhum valor.
 
 ## Operadores relacionais
 Os operadores relacionais comparam o membro a esquerda com o membro a direita, e o resultado da comparação é um valor booleano (true ou false).
