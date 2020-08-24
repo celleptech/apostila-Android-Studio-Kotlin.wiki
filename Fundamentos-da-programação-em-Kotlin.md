@@ -108,7 +108,7 @@ Representam os tipos fundamentais da linguagem e podem ser divididos em categori
 
 ```kotlin
 // Definindo os tipos de forma explícita
-val linguagem: String = "Python"
+val linguagem: String = "Kotlin"
 val letra: Char = 'z'
 val idade: Byte = 80
 val ano: Int = 1998
@@ -123,7 +123,7 @@ Kotlin consegue determinar automaticamente o tipo de dado em uma variável no mo
 
 ```kotlin
 // Utiliza a inferência de tipo para determinar o tipo de dado
-val linguagem = "Python" // String
+val linguagem = "Kotlin" // String
 val letra = 'z'          // Char
 val idade = 80           // Byte
 val ano = 1998           // Int
