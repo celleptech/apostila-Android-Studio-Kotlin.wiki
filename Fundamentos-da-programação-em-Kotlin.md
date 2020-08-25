@@ -361,6 +361,9 @@ capitais.removeAt(3)
 // Imprimindo o conteúdo da lista
 println(capitais)
 // -> [Distrito Federal, Paris, Washington, Roma, Buenos Aires]
+
+// Obtendo um elemento aleatório
+println(capitais.random())
 ``` 
 
 ```kotlin
