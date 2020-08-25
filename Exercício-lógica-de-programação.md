@@ -33,3 +33,5 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 1. Utilizando o loop de repetição for, desenvolva um algoritmo que imprima qualquer tabuada
 
 1. Utilizando o loop de repetição for, desenvolva um algoritmo que conte a quantidade de vogais em uma String
+
+> [Solução exercícios](https://github.com/celleptech/apostila-Android-Studio-Kotlin/wiki/Solu%C3%A7%C3%B5es-Exerc%C3%ADcios-L%C3%B3gica-de-Programa%C3%A7%C3%A3o)
