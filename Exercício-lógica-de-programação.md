@@ -20,14 +20,14 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 1. Desenvolva um algoritmo que calcule o desconto na venda de um produto
 
 ## Nível II
-1. Desenvolva um algoritmo que determine se uma pessoa é maior de idade ou não
+1. Utilizando a estrutura condicional, desenvolva um algoritmo que determine se uma pessoa é maior ou menor de idade
 
-1. Desenvolva um algoritmo que identifique se um determinado número inteiro é par ou ímpar
+1. Utilizando a estrutura condicional e operadores relacionais, desenvolva um algoritmo que identifique se um determinado número inteiro é par ou ímpar
 
-1. Desenvolva um algoritmo que simule um sistema de login
+1. Utilizando a estrutura condicional e operadores lógicos, desenvolva um algoritmo que simule um sistema de login
 
-1. Desenvolva um algoritmo que calcule o IMC de uma pessoa, imprima o valor do IMC e sua classificação
+1. Desenvolva uma função que calcule o IMC de uma pessoa e imprima o valor do IMC e sua classificação
 
-1. Desenvolva um algoritmo que imprima qualquer tabuada
+1. Utilizando o loop de repetição for, desenvolva um algoritmo que imprima qualquer tabuada
 
-1. Desenvolva um algoritmo que conte a quantidade de vogais em uma palavra
+1. Utilizando o loop de repetição for, desenvolva um algoritmo que conte a quantidade de vogais em uma String
