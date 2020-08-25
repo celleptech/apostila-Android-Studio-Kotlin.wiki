@@ -182,7 +182,7 @@ for (n in 0..10) {
 ```kotlin
 var vogais = 0
     
-for (letra in "paralelepipedo") {
+for (letra in "paralelepípedo") {
 
     if (letra == 'a' || letra == 'ã') {
         vogais = vogais + 1
