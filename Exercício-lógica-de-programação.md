@@ -28,7 +28,7 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 
 1. Utilizando a estrutura condicional e operadores lógicos, desenvolva um algoritmo que simule um sistema de login
 
-1. Desenvolva uma função que calcule e retorne o IMC de uma pessoa,  em seguida utilize o retorno da função para imprimir o valor do IMC e estrutura condicional para determinar sua classificação
+1. Desenvolva uma função que calcule o IMC de uma pessoa, imprimir o valor do IMC e sua classificação
 
 1. Utilizando o loop de repetição for, desenvolva um algoritmo que imprima qualquer tabuada
 
