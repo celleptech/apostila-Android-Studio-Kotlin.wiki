@@ -20,6 +20,8 @@ Pratique os conceitos aprendidos em aula resolvendo os exercícios de lógica de
 1. Desenvolva um algoritmo que calcule o desconto na venda de um produto
 
 ## Nível II
+1. Crie funções para as 4 operações aritméticas básicas
+
 1. Utilizando a estrutura condicional, desenvolva um algoritmo que determine se uma pessoa é maior ou menor de idade
 
 1. Utilizando a estrutura condicional e operadores relacionais, desenvolva um algoritmo que identifique se um determinado número inteiro é par ou ímpar
