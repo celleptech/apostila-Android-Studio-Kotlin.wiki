@@ -312,7 +312,7 @@ fun somar(valor1: Int, valor2: Int){
 somar(1, 1)
 ```
 
-O Kotlin exige que sejam declarados de forma explicita os tipos de dados dos parâmetros, e o tipo de retorno da função caso a mesma possua a instrução ***return**
+O Kotlin exige que sejam declarados de forma explicita os tipos de dados dos parâmetros, e o tipo de retorno da função caso a mesma possua a instrução **return**
 ```kotlin
 fun somar(valor1: Int, valor2: Int): Int{
     return valor1 + valor2
