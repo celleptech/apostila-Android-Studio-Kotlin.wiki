@@ -23,8 +23,8 @@ Então para que as máquinas compreendam as instruções escritas em Kotlin é n
 |--|--|--|
 | ```println("Hello World!")```|→|`000111010101000011101...`|
 
-## Conhecendo a formação básica de um programa
-Um programa escrito em Kotlin é formado basicamente por **instruções** e **informações**. As instruções dizem ao computador o que fazer, as informações são os dados que serão manipulados pelas instruções.
+## Conhecendo a estrutura básica de um programa
+Um programa escrito em Kotlin é basicamente formado por **instruções** e **informações**. As instruções dizem ao computador o que fazer, as informações são os dados manipulados pelas instruções.
 ```kotlin
 /*
  * Kotlin code
@@ -34,7 +34,7 @@ fun main() {
 }
 ```
 # Comentários
-Os comentários não são interpretados pelo Kotlin, por isso podem ser utilizados para adicionar anotações  no código.
+Os comentários não são interpretados pelo Kotlin, por isso podem ser utilizados para adicionar anotações no código.
 ```kotlin
 // Comentário de linha
 
@@ -52,6 +52,7 @@ Os tipos de dados existem para representar de forma programática os diversos ti
 * Literal (string)
 * Numérico (inteiro e real)
 * Booleano (true/false)
+* Coleção (lista)
 
 ```kotlin
 fun main() {
@@ -83,7 +84,7 @@ val tipoSanguineo = "O+"
 ```
 
 ## Listas
-Este tipo de variável também chamada de **vetor** ou **array**, permite armazenar diversos dados em formato de lista, onde cada elemento na lista ocupa uma posição numérica chamada de índice. O primeiro elemento da lista ocupa o índice 0.
+Uma lista é uma coleção ordenada de elementos, acessíveis por meio de um índice numérico (em Kotlin o primeiro item da lista ocupa o índice zero). Listas também são chamadas de **vetores** ou **arrays** e de maneira simples, permitem armazenar diversos dados em uma variável.
 
 ```kotlin
 val preferencia = arrayListOf("Cinema", "Teatro", "Games", "Arte", "Literatura")
@@ -92,21 +93,19 @@ println(preferencia[4])
 ```
 
 ## Regras para nomear variáveis
-1. O Kotlin é **case sensitive**, isso significa que a linguagem faz distinção entre nomes escritos com letras maiusculas e minusculas
+1. O Kotlin é **case sensitive**, isso significa que a linguagem faz distinção entre nomes escritos com letras maiúsculas e minúsculas
 
 2. O primeiro caractere do nome não deve ser um número ou um caractere especial ex. $%*_@ ..., utilize letras
 
 3. Não são permitidos espaços vazios no nome, utilize o padrão **camelCase** para escrever nomes compostos
 
-## Tipos são objetos
-Esta é uma das características que tornam o Kotlin uma linguagem versátil, organizada e produtiva. Quando atribuímos um valor a uma variável, estamos na verdade criando (instanciando) um objeto de acordo com o tipo do valor, este novo objeto é dotado de métodos e atributos úteis.
-
-> De forma simples, um objeto é a cópia em memória (instância) derivada de um molde chamado **classe** (mais detalhes sobre classes serão vistos no decorrer do curso).
+## Variáveis e objetos
+Na programação, um objeto é basicamente uma entidade virtual composta por métodos(operações) e atributos(valores). Em Kotlin, criamos novos objetos de determinados tipos ao atribuirmos valores em variáveis.
 
 ```kotlin
-val nome = "Steve"
-val idade = 52
-val cores = arrayListOf("azul", "amarelo", "vermelho", "roxo")
+val nome = "Steve" // String
+val idade = 52  // Int
+val cores = arrayListOf("azul", "amarelo", "vermelho", "roxo") // ArrayList
 
 println(nome.toUpperCase())
 println(nome.isEmpty())
@@ -115,6 +114,7 @@ println(nome.replace("e", "3"))
 println(idade.toDouble())
 println(cores.random())
 ```
+No exemplo, as variáveis nome, idade e cores recebem uma instância (cópia) dos tipos String, Int e ArrayList. Em Kotlin os métodos e atributos de um objeto são acessados através do ponto `.`
 
 # Template String
 Este recurso permite juntar dados em uma única string
