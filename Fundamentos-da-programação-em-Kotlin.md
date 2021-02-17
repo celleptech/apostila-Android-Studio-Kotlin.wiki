@@ -199,7 +199,7 @@ println(!false)
 ```
 
 # Estrutura condicional
-Um conjunto de instruções que permite quebrar o fluxo de execução linear do código e executar um certo escopo com base em determinada(s) condição(es).
+Um conjunto de instruções que permite quebrar o fluxo de execução linear do código e executar um certo escopo com base em determinada(s) condição(ões).
 
 ## Instrução if
 Testa determinada condição e executa o escopo do **if** se a condição for **verdadeira**.
@@ -266,6 +266,7 @@ for (vagal in vagais){
 }
 ```
 
+Uma **String** é uma lista ordenada de caracteres.
 ```kotlin
 val vogais = "aeiou"
 for (vagal in vagais){
@@ -302,6 +303,7 @@ fun somar(){
 somar()
 ```
 
+Funções podem ou não conter parâmetros de entrada. Os parâmetros trabalham como variáveis imutáveis, e existirão apenas dentro do escopo da função que os declarou.
 ```kotlin
 fun somar(valor1: Int, valor2: Int){
     println(valor1 + valor2)
@@ -310,6 +312,7 @@ fun somar(valor1: Int, valor2: Int){
 somar(1, 1)
 ```
 
+O Kotlin exige que sejam declarados de forma explicita os tipos de dados dos parâmetros, e o tipo de retorno da função caso a mesma possua a instrução ***return**
 ```kotlin
 fun somar(valor1: Int, valor2: Int): Int{
     return valor1 + valor2
