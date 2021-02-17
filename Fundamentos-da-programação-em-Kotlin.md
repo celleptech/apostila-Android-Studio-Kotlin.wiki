@@ -10,7 +10,7 @@ Uma linguagem de programação como o Kotlin, foi projetada para estar mais pró
 ```kotlin
 var me = Person()
 while (me.awake) {
-	me.code()
+    me.code()
 }
 ```
 Porém a única linguagem que as máquinas realmente compreendem é chamada de instruções binárias ou linguagem de máquina.
@@ -30,7 +30,7 @@ Um programa escrito em Kotlin é formado basicamente por **instruções** e **in
  * Kotlin code
 */
 fun main() {
-	println("Hello World!")
+    println("Hello World!")
 }
 ```
 # Comentários
@@ -55,10 +55,10 @@ Os tipos de dados existem para representar de forma programática os diversos ti
 
 ```kotlin
 fun main() {
-	println("Hello, World!")	// String
-	println(123)			// Int
-	println(3.14)			// Double
-	println(false)			// Boolean
+    println("Hello, World!")	// String
+    println(123)		// Int
+    println(3.14)		// Double
+    println(false)		// Boolean
 }
 ```
 
@@ -207,7 +207,7 @@ Testa determinada condição e executa o escopo do **if** se a condição for **
 ```kotlin
 val idade = 15
 if (idade > 17) {
-	println("Você é um adulto")
+    println("Você é um adulto")
 }
 ```
 
@@ -217,9 +217,9 @@ Testa determinada condição e executa o escopo do **if** se a condição for **
 ```kotlin
 val idade = 15
 if (idade >= 18) {
-	println("Maior de idade")
+    println("Maior de idade")
 } else {
-	println("Menor de idade")
+    println("Menor de idade")
 }
 ```
 
@@ -229,11 +229,11 @@ Testa múltiplas condições e executa o escopo da instrução **if/else-if** na
 ```kotlin
 val idade = 15
 if (idade < 12) {
-	println("Criança")
+    println("Criança")
 } else if (idade < 18) {
-	println("Adolescente")
+    println("Adolescente")
 } else if (idade < 60) {
-	println("Adulto")
+    println("Adulto")
 }
 ```
 
@@ -243,13 +243,13 @@ Testa múltiplas condições e executa o escopo da instrução **if/else-if** na
 ```kotlin
 val idade = 15
 if (idade < 12) {
-	println("Criança")
+    println("Criança")
 } else if (idade < 18) {
-	println("Adolescente")
+    println("Adolescente")
 } else if (idade < 60) {
-	println("Adulto")
+    println("Adulto")
 } else {
-	println("Idoso")
+    println("Idoso")
 }
 ```
 
@@ -262,32 +262,32 @@ O loop **for** repete seu escopo de acordo com a quantidade de itens em uma cole
 ```kotlin
 val vogais = arrayListOf("a", "e", "i", "o", "u")
 for (vagal in vagais){
-	println("Letra $vogal")
+    println("Letra $vogal")
 }
 ```
 
 ```kotlin
 val vogais = "aeiou"
 for (vagal in vagais){
-	println("Letra $vogal")
+    println("Letra $vogal")
 }
 ```
 
 ```kotlin
 for (n in 1..10){
-	println(n)
+    println(n)
 }
 ```
 
 ```kotlin
 for (n in 1..10 step 2){
-	println(n)
+    println(n)
 }
 ```
 
 ```kotlin
 for (n in 10 downTo 1){
-	println(n)
+    println(n)
 }
 ```
 
@@ -296,7 +296,7 @@ Uma função é um conjunto de instruções agrupadas com um nome, que pode ou n
 
 ```kotlin
 fun somar(){
-	println(1+1)
+    println(1+1)
 }
 
 somar()
@@ -304,7 +304,7 @@ somar()
 
 ```kotlin
 fun somar(valor1: Int, valor2: Int){
-	println(valor1 + valor2)
+    println(valor1 + valor2)
 }
 
 somar(1, 1)
@@ -312,7 +312,7 @@ somar(1, 1)
 
 ```kotlin
 fun somar(valor1: Int, valor2: Int): Int{
-	return valor1 + valor2
+    return valor1 + valor2
 }
 
 println(somar(1, 1) + 2)
