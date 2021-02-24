@@ -1,9 +1,4 @@
-# Conheça o Kotlin
-O Kotlin é uma linguagem de programação moderna, concisa e segura, criada pela **JetBrains** (empresa responsável pelo desenvolvimento do Android Studio) para substituir o Java.
-
-O Kotlin não é uma linguagem de programação de uso exclusivo dos desenvolvedores Android, pois trata-se de uma linguagem de múltiplos propósitos que pode ser utilizada para o desenvolvimento de aplicações multi plataforma, cliente-servidor, ciências de dados e até mesmo no front-end web.
-
-## Mas o que é uma linguagem de programação?
+# Mas o que é uma linguagem de programação?
 É uma linguagem formada por um conjunto de instruções e regras que permitem controlar o comportamento físico e lógico de uma máquina.
 
 Uma linguagem de programação como o Kotlin, foi projetada para estar mais próxima a linguagem de nós seres humanos, por isso é formada por um grupo de palavras reservadas, símbolos, e regida por regras sintáticas e semânticas.
@@ -22,6 +17,11 @@ Então para que as máquinas compreendam as instruções escritas em Kotlin é n
 |Código fonte| |Linguagem de máquina|
 |--|--|--|
 | ```println("Hello World!")```|→|`000111010101000011101...`|
+
+# Conheça o Kotlin
+O Kotlin é uma linguagem de programação moderna, concisa e segura, criada pela **JetBrains** (empresa responsável pelo desenvolvimento do Android Studio) para substituir o Java.
+
+O Kotlin não é uma linguagem de programação de uso exclusivo dos desenvolvedores Android, pois trata-se de uma linguagem de múltiplos propósitos que pode ser utilizada para o desenvolvimento de aplicações multi plataforma, cliente-servidor, ciências de dados e até mesmo no front-end web.
 
 ## Conhecendo a estrutura básica de um programa
 Um programa escrito em Kotlin é basicamente formado por **instruções** e **informações**. As instruções dizem ao computador o que fazer, as informações são os dados manipulados pelas instruções.
